@@ -1,0 +1,3596 @@
+{
+ "meta": {
+  "account": "@leooon__r",
+  "nickname": "구운피",
+  "collected_at": "2026-11-30",
+  "post_count": 198,
+  "image_count": 49,
+  "period": [
+   "2026-10-19",
+   "2026-11-30"
+  ]
+ },
+ "days": [
+  {
+   "date": "2026-11-30",
+   "label": "11월 30일 상한가·특징주",
+   "market": {
+    "kospi": {
+     "value": 5221.17,
+     "pct": 6.21
+    },
+    "kosdaq": {
+     "value": 736.55,
+     "pct": 3.89
+    }
+   },
+   "summary": "정규장 마감 · 코스피 +6.21% 급등, 테마별 상한가 7선",
+   "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr",
+   "image": "img/2026-11-30_DgXIgIIEphr_0.jpg",
+   "themes": [
+    {
+     "theme": "양자보안",
+     "catalyst": "EU 양자내성암호 의무화 추진",
+     "stocks": [
+      {
+       "name": "엑스게이트",
+       "pct": 29.99,
+       "limit_up": true
+      },
+      {
+       "name": "아이씨티케이",
+       "pct": 29.97,
+       "limit_up": true
+      },
+      {
+       "name": "한국첨단소재",
+       "pct": 29.83,
+       "limit_up": true
+      }
+     ]
+    },
+    {
+     "theme": "로봇",
+     "catalyst": "휴머노이드 양산 기대",
+     "stocks": [
+      {
+       "name": "씨메스로보틱스",
+       "pct": 29.98,
+       "limit_up": true
+      },
+      {
+       "name": "인탑스",
+       "pct": 29.94,
+       "limit_up": true
+      }
+     ]
+    },
+    {
+     "theme": "남북경협",
+     "catalyst": "김정은 방중 소식",
+     "stocks": [
+      {
+       "name": "인디에프",
+       "pct": 29.88,
+       "limit_up": true
+      },
+      {
+       "name": "좋은사람들",
+       "pct": 29.73,
+       "limit_up": true
+      }
+     ]
+    }
+   ],
+   "featured": [
+    {
+     "theme": "광통신",
+     "stocks": [
+      {
+       "name": "코위버",
+       "pct": 25.33
+      },
+      {
+       "name": "우리로",
+       "pct": 18.68
+      }
+     ]
+    },
+    {
+     "theme": "보안",
+     "stocks": [
+      {
+       "name": "아톤",
+       "pct": 26.68
+      },
+      {
+       "name": "드림시큐리티",
+       "pct": 24.44
+      }
+     ]
+    },
+    {
+     "theme": "반도체",
+     "stocks": [
+      {
+       "name": "에스코",
+       "pct": 18.13
+      },
+      {
+       "name": "SK하이닉스",
+       "pct": 11.44
+      }
+     ]
+    },
+    {
+     "theme": "로봇",
+     "stocks": [
+      {
+       "name": "삼현",
+       "pct": 13.72
+      },
+      {
+       "name": "레인보우로보틱스",
+       "pct": 7.91
+      }
+     ]
+    },
+    {
+     "theme": "전력·금융",
+     "stocks": [
+      {
+       "name": "가온전선",
+       "pct": 17.31
+      },
+      {
+       "name": "한국금융지주",
+       "pct": 11.89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "label": "오늘의 특징주 (01·02)",
+   "market": {
+    "kospi": {
+     "value": 5018.85,
+     "pct": -0.81
+    },
+    "kosdaq": {
+     "value": 638.97,
+     "pct": -0.82
+    }
+   },
+   "summary": "정규장 종가 · 지수 약세 속 항공 재편·광통신·보안 중심 개별 종목 강세",
+   "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI",
+   "image": "img/2026-11-09_DfhOm3qEodI_0.jpg",
+   "themes": [
+    {
+     "theme": "항공",
+     "catalyst": "항공 IT 계열사 재편·통합 시너지 기대",
+     "stocks": [
+      {
+       "name": "아시아나IDT",
+       "pct": 29.99,
+       "limit_up": true
+      }
+     ]
+    },
+    {
+     "theme": "광통신",
+     "catalyst": "AI 광통신 수요·3분기 실적 개선",
+     "stocks": [
+      {
+       "name": "머큐리",
+       "pct": 29.99,
+       "limit_up": true
+      }
+     ]
+    }
+   ],
+   "featured": [
+    {
+     "theme": "바이오·제약",
+     "stocks": [
+      {
+       "name": "박셀바이오",
+       "pct": 29.97,
+       "limit_up": true,
+       "note": "CAR-T 등 연구 성과 발표·전임상 단계"
+      },
+      {
+       "name": "노을",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "27.5억원 유상증자 납입·경영 개선 기대"
+      }
+     ]
+    },
+    {
+     "theme": "보안",
+     "stocks": [
+      {
+       "name": "한싹",
+       "pct": 29.87,
+       "limit_up": true,
+       "note": "금융권 해킹 이슈·보안 투자 확대 기대"
+      }
+     ]
+    },
+    {
+     "theme": "수급·경영권",
+     "stocks": [
+      {
+       "name": "파이온엑스",
+       "pct": 29.94,
+       "limit_up": true,
+       "note": "경영권 매각·신규 자금 유입 기대"
+      },
+      {
+       "name": "에코캡",
+       "pct": 29.9,
+       "limit_up": true,
+       "note": "저가 매수·단기 수급 집중"
+      },
+      {
+       "name": "셈에이지",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "뚜렷한 신규 공시 없이 단기 매수세"
+      },
+      {
+       "name": "오가닉티코스메틱",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "뚜렷한 신규 공시 없이 수급 집중"
+      }
+     ]
+    },
+    {
+     "theme": "반도체",
+     "stocks": [
+      {
+       "name": "RFHIC",
+       "pct": 14.11,
+       "note": "3분기 영업익 YoY +194.3%·방산·통신 성장 전망"
+      },
+      {
+       "name": "심텍",
+       "pct": 6.84,
+       "note": "저가 매수·기판주 반등"
+      },
+      {
+       "name": "주성엔지니어링",
+       "pct": 6.7,
+       "note": "장비주 반등"
+      },
+      {
+       "name": "이오테크닉스",
+       "pct": 6.0,
+       "note": "장비주 동반 강세"
+      },
+      {
+       "name": "한진칼",
+       "pct": 5.81,
+       "note": "호반그룹·조원태 회장 지분 경쟁"
+      },
+      {
+       "name": "SK바이오사이언스",
+       "pct": 5.21,
+       "note": "3분기 매출 증가·영업손실 축소"
+      }
+     ]
+    }
+   ],
+   "decliners": [
+    {
+     "name": "에드바이오텍",
+     "pct": -29.94,
+     "note": "전환사채 잠재 매물·소수계좌 매도 집중 우려"
+    },
+    {
+     "name": "씨젠",
+     "pct": -20.0,
+     "note": "3분기 영업이익 시장 기대치 하회"
+    },
+    {
+     "name": "알테오젠",
+     "pct": -16.01,
+     "note": "미국 약가협상 규정 변경·SC 로열티 우려"
+    }
+   ],
+   "insight": "실적은 전년 대비 성장뿐 아니라 시장 예상치 총족 여부까지 함께 확인"
+  }
+ ],
+ "records": [
+  {
+   "id": "DeqKdHtEuB8",
+   "date": "2026-10-19",
+   "time": "02:15",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "가겠지 17900정도는",
+   "url": "https://www.threads.com/@leooon__r/post/DeqKdHtEuB8",
+   "images": [
+    "img/2026-10-19_DeqKdHtEuB8_0.jpg"
+   ]
+  },
+  {
+   "id": "DeqN2bSEtJK",
+   "date": "2026-10-19",
+   "time": "02:45",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "수급을 보자 10만까지 참기",
+   "url": "https://www.threads.com/@leooon__r/post/DeqN2bSEtJK",
+   "images": [
+    "img/2026-10-19_DeqN2bSEtJK_0.jpg"
+   ]
+  },
+  {
+   "id": "DeqYn5IkqgV",
+   "date": "2026-10-19",
+   "time": "04:19",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "갈꺼니",
+   "url": "https://www.threads.com/@leooon__r/post/DeqYn5IkqgV",
+   "images": [
+    "img/2026-10-19_DeqYn5IkqgV_0.jpg"
+   ]
+  },
+  {
+   "id": "DeqaKvXkume",
+   "date": "2026-10-19",
+   "time": "04:33",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "각도가 이쁜것같음",
+   "url": "https://www.threads.com/@leooon__r/post/DeqaKvXkume",
+   "images": [
+    "img/2026-10-19_DeqaKvXkume_0.jpg"
+   ]
+  },
+  {
+   "id": "DeqhJMMEnUa",
+   "date": "2026-10-19",
+   "time": "05:34",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "그만내려가도 될것같은 곳에 도착🙈",
+   "url": "https://www.threads.com/@leooon__r/post/DeqhJMMEnUa",
+   "images": [
+    "img/2026-10-19_DeqhJMMEnUa_0.jpg"
+   ]
+  },
+  {
+   "id": "DeqyvrWEgSl",
+   "date": "2026-10-19",
+   "time": "08:08",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "서진씨는 시원하게 한번 놀다오셔도 될것 같은데.. 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DeqyvrWEgSl",
+   "images": [
+    "img/2026-10-19_DeqyvrWEgSl_0.jpg"
+   ]
+  },
+  {
+   "id": "Deq1RGdEg7_",
+   "date": "2026-10-19",
+   "time": "08:30",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "바닥이었다고?",
+   "url": "https://www.threads.com/@leooon__r/post/Deq1RGdEg7_",
+   "images": [
+    "img/2026-10-19_Deq1RGdEg7__0.jpg"
+   ]
+  },
+  {
+   "id": "Deq35b5kpWf",
+   "date": "2026-10-19",
+   "time": "08:53",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "오를지 내릴지 알 수 없기에 일단 사본다",
+   "url": "https://www.threads.com/@leooon__r/post/Deq35b5kpWf",
+   "images": [
+    "img/2026-10-19_Deq35b5kpWf_0.jpg"
+   ]
+  },
+  {
+   "id": "Deq9npdEt4Y",
+   "date": "2026-10-19",
+   "time": "09:43",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "관심없을때 미리미리",
+   "url": "https://www.threads.com/@leooon__r/post/Deq9npdEt4Y",
+   "images": [
+    "img/2026-10-19_Deq9npdEt4Y_0.jpg"
+   ]
+  },
+  {
+   "id": "DerL4A2kmYf",
+   "date": "2026-10-19",
+   "time": "11:47",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "저아래로 놀러가면 사겠다는이야긴데.... 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DerL4A2kmYf",
+   "images": []
+  },
+  {
+   "id": "Derd4urEoyU",
+   "date": "2026-10-19",
+   "time": "14:25",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "슝 하고 3만원갈것같은 느낌적인 느낌",
+   "url": "https://www.threads.com/@leooon__r/post/Derd4urEoyU",
+   "images": [
+    "img/2026-10-19_Derd4urEoyU_0.jpg"
+   ]
+  },
+  {
+   "id": "DeriM-qEocD",
+   "date": "2026-10-19",
+   "time": "15:02",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "이 계단을 오르면 어디로 가는건가요",
+   "url": "https://www.threads.com/@leooon__r/post/DeriM-qEocD",
+   "images": [
+    "img/2026-10-19_DeriM-qEocD_0.jpg"
+   ]
+  },
+  {
+   "id": "DesXwUsEtpH",
+   "date": "2026-10-19",
+   "time": "22:50",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "대장님은 회전회오리 슛으로",
+   "url": "https://www.threads.com/@leooon__r/post/DesXwUsEtpH",
+   "images": [
+    "img/2026-10-19_DesXwUsEtpH_0.jpg"
+   ]
+  },
+  {
+   "id": "DesZ9lyEpcW",
+   "date": "2026-10-19",
+   "time": "23:09",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "갈 길이 구만리",
+   "url": "https://www.threads.com/@leooon__r/post/DesZ9lyEpcW",
+   "images": [
+    "img/2026-10-19_DesZ9lyEpcW_0.jpg"
+   ]
+  },
+  {
+   "id": "DesbcCsEhow",
+   "date": "2026-10-19",
+   "time": "23:22",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "리노야 가도될것같아",
+   "url": "https://www.threads.com/@leooon__r/post/DesbcCsEhow",
+   "images": [
+    "img/2026-10-19_DesbcCsEhow_0.jpg"
+   ]
+  },
+  {
+   "id": "DespFumEuKP",
+   "date": "2026-10-20",
+   "time": "01:22",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "주워야해...",
+   "url": "https://www.threads.com/@leooon__r/post/DespFumEuKP",
+   "images": [
+    "img/2026-10-20_DespFumEuKP_0.jpg"
+   ]
+  },
+  {
+   "id": "Dest1QyEkvU",
+   "date": "2026-10-20",
+   "time": "02:03",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "더 내려가면 안되는곳 구경하고옴",
+   "url": "https://www.threads.com/@leooon__r/post/Dest1QyEkvU",
+   "images": [
+    "img/2026-10-20_Dest1QyEkvU_0.jpg",
+    "img/2026-10-20_Dest1QyEkvU_1.jpg"
+   ]
+  },
+  {
+   "id": "DesvaQ5ksi3",
+   "date": "2026-10-20",
+   "time": "02:17",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "아쉽다 쫄지말아야해",
+   "url": "https://www.threads.com/@leooon__r/post/DesvaQ5ksi3",
+   "images": []
+  },
+  {
+   "id": "DetC2eGEung",
+   "date": "2026-10-20",
+   "time": "05:07",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "위험한곳이 궁금하긴하지.. 나쁜길로 빠지지않으면 우선 353까지는..",
+   "url": "https://www.threads.com/@leooon__r/post/DetC2eGEung",
+   "images": []
+  },
+  {
+   "id": "DetWrcSEinF",
+   "date": "2026-10-20",
+   "time": "08:00",
+   "type": "종목관찰",
+   "stock": "한양디지텍",
+   "theme": [],
+   "tag": "한양디지텍",
+   "note": "험한곳에 발을 살짝 내딛음",
+   "url": "https://www.threads.com/@leooon__r/post/DetWrcSEinF",
+   "images": []
+  },
+  {
+   "id": "Detfx_fEuLF",
+   "date": "2026-10-20",
+   "time": "09:20",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "손절을 짧게 잡으면 되지않을까",
+   "url": "https://www.threads.com/@leooon__r/post/Detfx_fEuLF",
+   "images": []
+  },
+  {
+   "id": "DetjmOpkjEA",
+   "date": "2026-10-20",
+   "time": "09:53",
+   "type": "종목관찰",
+   "stock": "서진시스템",
+   "theme": [],
+   "tag": "서진시스템",
+   "note": "서진씨 클럽앞 드드등장",
+   "url": "https://www.threads.com/@leooon__r/post/DetjmOpkjEA",
+   "images": []
+  },
+  {
+   "id": "Detxc3DEtGn",
+   "date": "2026-10-20",
+   "time": "11:54",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "그래서 대체 언제요..",
+   "url": "https://www.threads.com/@leooon__r/post/Detxc3DEtGn",
+   "images": []
+  },
+  {
+   "id": "DeuAk-xkoSY",
+   "date": "2026-10-20",
+   "time": "14:06",
+   "type": "종목관찰",
+   "stock": "뉴파워프라즈마",
+   "theme": [],
+   "tag": "뉴파워프라즈마",
+   "note": "파워넘치게 갈수도?",
+   "url": "https://www.threads.com/@leooon__r/post/DeuAk-xkoSY",
+   "images": []
+  },
+  {
+   "id": "DeuGWCMkiiX",
+   "date": "2026-10-20",
+   "time": "14:57",
+   "type": "종목관찰",
+   "stock": "SK 이노베이션",
+   "theme": [],
+   "tag": "SK 이노베이션",
+   "note": "기모아서 빵쏘면 막막 205000도가고📈",
+   "url": "https://www.threads.com/@leooon__r/post/DeuGWCMkiiX",
+   "images": []
+  },
+  {
+   "id": "Deu_eUgEhJK",
+   "date": "2026-10-20",
+   "time": "23:16",
+   "type": "종목관찰",
+   "stock": "삼성SDI",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "삼성SDI",
+   "note": "회전 회오",
+   "url": "https://www.threads.com/@leooon__r/post/Deu_eUgEhJK",
+   "images": []
+  },
+  {
+   "id": "DevAzuMkkRf",
+   "date": "2026-10-20",
+   "time": "23:27",
+   "type": "종목관찰",
+   "stock": "삼양식품",
+   "theme": [],
+   "tag": "삼양식품",
+   "note": "불닭 레츠고 (매운거못먹어서 먹어본적없음)",
+   "url": "https://www.threads.com/@leooon__r/post/DevAzuMkkRf",
+   "images": []
+  },
+  {
+   "id": "DevB6-uEuTI",
+   "date": "2026-10-20",
+   "time": "23:37",
+   "type": "종목관찰",
+   "stock": "롯데에너지머티리얼즈",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "롯데에너지머티리얼즈",
+   "note": "이정도면 언제든 위로 쏴도 이상하지않을듯",
+   "url": "https://www.threads.com/@leooon__r/post/DevB6-uEuTI",
+   "images": []
+  },
+  {
+   "id": "DevFy-zknIe",
+   "date": "2026-10-21",
+   "time": "00:11",
+   "type": "종목관찰",
+   "stock": "한양디지텍",
+   "theme": [],
+   "tag": "한양디지텍",
+   "note": "올바른길로 돌아왔 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DevFy-zknIe",
+   "images": []
+  },
+  {
+   "id": "DevG43Lkklu",
+   "date": "2026-10-21",
+   "time": "00:21",
+   "type": "종목관찰",
+   "stock": "디바이스",
+   "theme": [],
+   "tag": "디바이스",
+   "note": "바닥이라고 뜸",
+   "url": "https://www.threads.com/@leooon__r/post/DevG43Lkklu",
+   "images": []
+  },
+  {
+   "id": "DevHGIpkpIA",
+   "date": "2026-10-21",
+   "time": "00:22",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "도착 353 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DevHGIpkpIA",
+   "images": []
+  },
+  {
+   "id": "Dev1lgukjDs",
+   "date": "2026-10-21",
+   "time": "07:09",
+   "type": "종목관찰",
+   "stock": "서진시스템",
+   "theme": [],
+   "tag": "서진시스템",
+   "note": "놀다오랜다고 진짜 신나게 논 서진씨",
+   "url": "https://www.threads.com/@leooon__r/post/Dev1lgukjDs",
+   "images": []
+  },
+  {
+   "id": "Dev6OStEvvd",
+   "date": "2026-10-21",
+   "time": "07:49",
+   "type": "종목관찰",
+   "stock": "동국산업",
+   "theme": [],
+   "tag": "동국산업",
+   "note": "버티는거같은디.. 아리까리🙈",
+   "url": "https://www.threads.com/@leooon__r/post/Dev6OStEvvd",
+   "images": []
+  },
+  {
+   "id": "DewAzcoEkD6",
+   "date": "2026-10-21",
+   "time": "08:47",
+   "type": "종목관찰",
+   "stock": "코리아 써키트",
+   "theme": [],
+   "tag": "코리아 써키트",
+   "note": "너도 이제 가라",
+   "url": "https://www.threads.com/@leooon__r/post/DewAzcoEkD6",
+   "images": []
+  },
+  {
+   "id": "DewD16gkrGH",
+   "date": "2026-10-21",
+   "time": "09:13",
+   "type": "종목관찰",
+   "stock": "샘씨엔에스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "샘씨엔에스",
+   "note": "샘씨 너도 고만놀고 이제 일해",
+   "url": "https://www.threads.com/@leooon__r/post/DewD16gkrGH",
+   "images": []
+  },
+  {
+   "id": "DewMcgwkt49",
+   "date": "2026-10-21",
+   "time": "10:28",
+   "type": "종목관찰",
+   "stock": "파인엠텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "파인엠텍",
+   "note": "스타 4:4 너만오면고😝",
+   "url": "https://www.threads.com/@leooon__r/post/DewMcgwkt49",
+   "images": []
+  },
+  {
+   "id": "DexbGkmExGF",
+   "date": "2026-10-21",
+   "time": "21:56",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "미리미리 한번씩 봐두기",
+   "url": "https://www.threads.com/@leooon__r/post/DexbGkmExGF",
+   "images": [
+    "img/2026-10-21_DexbGkmExGF_0.jpg"
+   ]
+  },
+  {
+   "id": "DexkhOmEpfx",
+   "date": "2026-10-21",
+   "time": "23:18",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "츄라이 해볼만했다",
+   "url": "https://www.threads.com/@leooon__r/post/DexkhOmEpfx",
+   "images": []
+  },
+  {
+   "id": "DexmrVrkibz",
+   "date": "2026-10-21",
+   "time": "23:37",
+   "type": "종목관찰",
+   "stock": "롯데렌탈",
+   "theme": [],
+   "tag": "롯데렌탈",
+   "note": "약정끝나감",
+   "url": "https://www.threads.com/@leooon__r/post/DexmrVrkibz",
+   "images": []
+  },
+  {
+   "id": "Dextrslkn5-",
+   "date": "2026-10-22",
+   "time": "00:38",
+   "type": "종목관찰",
+   "stock": "대주전자재료",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "대주전자재료",
+   "note": "오늘도 색칠중 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/Dextrslkn5-",
+   "images": []
+  },
+  {
+   "id": "DeyDvmxkmgo",
+   "date": "2026-10-22",
+   "time": "03:51",
+   "type": "종목관찰",
+   "stock": "코세스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "코세스",
+   "note": "얼굴값을 함",
+   "url": "https://www.threads.com/@leooon__r/post/DeyDvmxkmgo",
+   "images": []
+  },
+  {
+   "id": "De0E85bEnKO",
+   "date": "2026-10-22",
+   "time": "22:40",
+   "type": "종목관찰",
+   "stock": "샌즈랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "샌즈랩",
+   "note": "빠질때 잘 잡으면 될것같은데",
+   "url": "https://www.threads.com/@leooon__r/post/De0E85bEnKO",
+   "images": []
+  },
+  {
+   "id": "De0FjkCEpuC",
+   "date": "2026-10-22",
+   "time": "22:45",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "출발선으로 다시옴",
+   "url": "https://www.threads.com/@leooon__r/post/De0FjkCEpuC",
+   "images": []
+  },
+  {
+   "id": "De0I3D_koBf",
+   "date": "2026-10-22",
+   "time": "23:14",
+   "type": "종목관찰",
+   "stock": "케이씨텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "케이씨텍",
+   "note": "후후 열심히 불어",
+   "url": "https://www.threads.com/@leooon__r/post/De0I3D_koBf",
+   "images": []
+  },
+  {
+   "id": "De0PuIEkrv5",
+   "date": "2026-10-23",
+   "time": "00:14",
+   "type": "종목관찰",
+   "stock": "샌즈랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "샌즈랩",
+   "note": "이렇게 된다고🙃",
+   "url": "https://www.threads.com/@leooon__r/post/De0PuIEkrv5",
+   "images": []
+  },
+  {
+   "id": "De0SJ82E5kC",
+   "date": "2026-10-23",
+   "time": "00:35",
+   "type": "종목관찰",
+   "stock": "대주전자재료",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "대주전자재료",
+   "note": "오늘은 아래도 칠하고🙈..",
+   "url": "https://www.threads.com/@leooon__r/post/De0SJ82E5kC",
+   "images": []
+  },
+  {
+   "id": "De4iHJ-EssB",
+   "date": "2026-10-24",
+   "time": "16:12",
+   "type": "종목관찰",
+   "stock": "씨어스",
+   "theme": [],
+   "tag": "씨어스",
+   "note": "글래머러스할것같은 🙈",
+   "url": "https://www.threads.com/@leooon__r/post/De4iHJ-EssB",
+   "images": []
+  },
+  {
+   "id": "De5Ypq8knPJ",
+   "date": "2026-10-25",
+   "time": "00:10",
+   "type": "종목관찰",
+   "stock": "엑시콘",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "엑시콘",
+   "note": "예상을 해봄😝",
+   "url": "https://www.threads.com/@leooon__r/post/De5Ypq8knPJ",
+   "images": []
+  },
+  {
+   "id": "De6Az-FEv08",
+   "date": "2026-10-25",
+   "time": "06:00",
+   "type": "종목관찰",
+   "stock": "흥구석유",
+   "theme": [],
+   "tag": "흥구석유",
+   "note": "😆",
+   "url": "https://www.threads.com/@leooon__r/post/De6Az-FEv08",
+   "images": []
+  },
+  {
+   "id": "De6kQSvkoHf",
+   "date": "2026-10-25",
+   "time": "11:09",
+   "type": "종목관찰",
+   "stock": "유니퀘스트",
+   "theme": [],
+   "tag": "유니퀘스트",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/De6kQSvkoHf",
+   "images": []
+  },
+  {
+   "id": "De67ipyks2w",
+   "date": "2026-10-25",
+   "time": "14:33",
+   "type": "종목관찰",
+   "stock": "테스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "테스",
+   "note": "다양하게해봄",
+   "url": "https://www.threads.com/@leooon__r/post/De67ipyks2w",
+   "images": []
+  },
+  {
+   "id": "De7ulREE7qv",
+   "date": "2026-10-25",
+   "time": "21:58",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "미리미리 공부✍️ 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/De7ulREE7qv",
+   "images": [
+    "img/2026-10-25_De7ulREE7qv_0.jpg"
+   ]
+  },
+  {
+   "id": "De7vpFKE8U4",
+   "date": "2026-10-25",
+   "time": "22:08",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "한글과컴퓨터 - 한컴(030520) 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/De7vpFKE8U4",
+   "images": []
+  },
+  {
+   "id": "De74M4FklbV",
+   "date": "2026-10-25",
+   "time": "23:22",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "그래 그냥 보안하자",
+   "url": "https://www.threads.com/@leooon__r/post/De74M4FklbV",
+   "images": []
+  },
+  {
+   "id": "De8FEe4EhVA",
+   "date": "2026-10-26",
+   "time": "01:15",
+   "type": "종목관찰",
+   "stock": "HT로보틱스",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "HT로보틱스",
+   "note": "와 높다",
+   "url": "https://www.threads.com/@leooon__r/post/De8FEe4EhVA",
+   "images": []
+  },
+  {
+   "id": "De8H9jgEuHY",
+   "date": "2026-10-26",
+   "time": "01:40",
+   "type": "종목관찰",
+   "stock": "씨어스",
+   "theme": [],
+   "tag": "씨어스",
+   "note": "음 이럼 약간 짝..🤔",
+   "url": "https://www.threads.com/@leooon__r/post/De8H9jgEuHY",
+   "images": []
+  },
+  {
+   "id": "De8zgU_EvIT",
+   "date": "2026-10-26",
+   "time": "08:01",
+   "type": "종목관찰",
+   "stock": "엘리스",
+   "theme": [],
+   "tag": "엘리스",
+   "note": "탑엘리스 좋대서 픽함 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/De8zgU_EvIT",
+   "images": []
+  },
+  {
+   "id": "De9e81WEtAA",
+   "date": "2026-10-26",
+   "time": "14:20",
+   "type": "종목관찰",
+   "stock": "지씨지놈",
+   "theme": [],
+   "tag": "지씨지놈",
+   "note": "🧬 지씨지놈｜혈액으로 암을 조기에 찾는 기업",
+   "url": "https://www.threads.com/@leooon__r/post/De9e81WEtAA",
+   "images": []
+  },
+  {
+   "id": "De-X9wpE6We",
+   "date": "2026-10-26",
+   "time": "22:38",
+   "type": "종목관찰",
+   "stock": "티에프이",
+   "theme": [],
+   "tag": "티에프이",
+   "note": "어제샀어야지",
+   "url": "https://www.threads.com/@leooon__r/post/De-X9wpE6We",
+   "images": []
+  },
+  {
+   "id": "De-ixqSkuji",
+   "date": "2026-10-27",
+   "time": "00:13",
+   "type": "종목관찰",
+   "stock": "엘리스",
+   "theme": [],
+   "tag": "엘리스",
+   "note": "탑엘리스 하드캐리중",
+   "url": "https://www.threads.com/@leooon__r/post/De-ixqSkuji",
+   "images": []
+  },
+  {
+   "id": "De-lIMPksoE",
+   "date": "2026-10-27",
+   "time": "00:33",
+   "type": "종목관찰",
+   "stock": "티에프이",
+   "theme": [],
+   "tag": "티에프이",
+   "note": "오늘사도 되었다😝",
+   "url": "https://www.threads.com/@leooon__r/post/De-lIMPksoE",
+   "images": []
+  },
+  {
+   "id": "De-ml_eEoUI",
+   "date": "2026-10-27",
+   "time": "00:46",
+   "type": "종목관찰",
+   "stock": "엑시콘",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "엑시콘",
+   "note": "majadda🙈",
+   "url": "https://www.threads.com/@leooon__r/post/De-ml_eEoUI",
+   "images": []
+  },
+  {
+   "id": "De_NfqNErtU",
+   "date": "2026-10-27",
+   "time": "06:26",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "하면되잖아",
+   "url": "https://www.threads.com/@leooon__r/post/De_NfqNErtU",
+   "images": []
+  },
+  {
+   "id": "De_T3UxkkST",
+   "date": "2026-10-27",
+   "time": "07:22",
+   "type": "종목관찰",
+   "stock": "뷰노",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "뷰노",
+   "note": "저게 막는가봄 기모아서 뚫으면됨",
+   "url": "https://www.threads.com/@leooon__r/post/De_T3UxkkST",
+   "images": []
+  },
+  {
+   "id": "De_m88_Esqm",
+   "date": "2026-10-27",
+   "time": "10:09",
+   "type": "종목관찰",
+   "stock": "로보티즈",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "로보티즈",
+   "note": "40만 안가고?",
+   "url": "https://www.threads.com/@leooon__r/post/De_m88_Esqm",
+   "images": []
+  },
+  {
+   "id": "De_3E-LkkI6",
+   "date": "2026-10-27",
+   "time": "12:29",
+   "type": "종목관찰",
+   "stock": "OCI홀딩스",
+   "theme": [],
+   "tag": "OCI홀딩스",
+   "note": "모르겠고 기다리면 가긋지",
+   "url": "https://www.threads.com/@leooon__r/post/De_3E-LkkI6",
+   "images": []
+  },
+  {
+   "id": "DfAGyILEkCi",
+   "date": "2026-10-27",
+   "time": "14:47",
+   "type": "종목관찰",
+   "stock": "CJ ENM",
+   "theme": [
+    "엔터·미디어"
+   ],
+   "tag": "CJ ENM",
+   "note": "얘도 머가있나?",
+   "url": "https://www.threads.com/@leooon__r/post/DfAGyILEkCi",
+   "images": []
+  },
+  {
+   "id": "DfA3gATE1UK",
+   "date": "2026-10-27",
+   "time": "21:52",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "미리미리 공부 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfA3gATE1UK",
+   "images": [
+    "img/2026-10-27_DfA3gATE1UK_0.jpg"
+   ]
+  },
+  {
+   "id": "DfA3nyzE938",
+   "date": "2026-10-27",
+   "time": "21:53",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "설마 서진씨 오늘가면 정말 안맞아 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfA3nyzE938",
+   "images": []
+  },
+  {
+   "id": "DfBVyt1ksAS",
+   "date": "2026-10-28",
+   "time": "02:17",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "간당",
+   "url": "https://www.threads.com/@leooon__r/post/DfBVyt1ksAS",
+   "images": []
+  },
+  {
+   "id": "DfBZ28dEtci",
+   "date": "2026-10-28",
+   "time": "02:53",
+   "type": "종목관찰",
+   "stock": "지씨지놈",
+   "theme": [],
+   "tag": "지씨지놈",
+   "note": "이놈",
+   "url": "https://www.threads.com/@leooon__r/post/DfBZ28dEtci",
+   "images": []
+  },
+  {
+   "id": "DfBfnM0ksZw",
+   "date": "2026-10-28",
+   "time": "03:43",
+   "type": "종목관찰",
+   "stock": "코세스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "코세스",
+   "note": "얼굴값을함",
+   "url": "https://www.threads.com/@leooon__r/post/DfBfnM0ksZw",
+   "images": []
+  },
+  {
+   "id": "DfBhycXEmNX",
+   "date": "2026-10-28",
+   "time": "04:02",
+   "type": "테마",
+   "stock": "",
+   "theme": [
+    "원전"
+   ],
+   "tag": "원전",
+   "note": "원전 공부해둘것",
+   "url": "https://www.threads.com/@leooon__r/post/DfBhycXEmNX",
+   "images": []
+  },
+  {
+   "id": "DfEvI91knzA",
+   "date": "2026-10-29",
+   "time": "09:56",
+   "type": "종목관찰",
+   "stock": "라온시큐어",
+   "theme": [
+    "보안"
+   ],
+   "tag": "라온시큐어",
+   "note": "지그미니",
+   "url": "https://www.threads.com/@leooon__r/post/DfEvI91knzA",
+   "images": []
+  },
+  {
+   "id": "DfFGgO_ErVl",
+   "date": "2026-10-29",
+   "time": "13:20",
+   "type": "종목관찰",
+   "stock": "한솔케미칼",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "한솔케미칼",
+   "note": "느긋하게",
+   "url": "https://www.threads.com/@leooon__r/post/DfFGgO_ErVl",
+   "images": []
+  },
+  {
+   "id": "DfFNmPEErLS",
+   "date": "2026-10-29",
+   "time": "14:22",
+   "type": "테마",
+   "stock": "",
+   "theme": [],
+   "tag": "주도주",
+   "note": "오늘 상승이유 정리해봄",
+   "url": "https://www.threads.com/@leooon__r/post/DfFNmPEErLS",
+   "images": [
+    "img/2026-10-29_DfFNmPEErLS_0.jpg",
+    "img/2026-10-29_DfFNmPEErLS_1.jpg"
+   ]
+  },
+  {
+   "id": "DfGCc95Ey1R",
+   "date": "2026-10-29",
+   "time": "22:04",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "미리미리미리 공부",
+   "url": "https://www.threads.com/@leooon__r/post/DfGCc95Ey1R",
+   "images": [
+    "img/2026-10-29_DfGCc95Ey1R_0.jpg"
+   ]
+  },
+  {
+   "id": "DfGKbPVErQG",
+   "date": "2026-10-29",
+   "time": "23:14",
+   "type": "종목관찰",
+   "stock": "해성 디에스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "해성 디에스",
+   "note": "자리가 왔나?",
+   "url": "https://www.threads.com/@leooon__r/post/DfGKbPVErQG",
+   "images": []
+  },
+  {
+   "id": "DfGOs3Nkkkp",
+   "date": "2026-10-29",
+   "time": "23:51",
+   "type": "종목관찰",
+   "stock": "토모 큐브",
+   "theme": [],
+   "tag": "토모 큐브",
+   "note": "여기를 기준으로",
+   "url": "https://www.threads.com/@leooon__r/post/DfGOs3Nkkkp",
+   "images": []
+  },
+  {
+   "id": "DfMzDE_kv1W",
+   "date": "2026-11-01",
+   "time": "13:04",
+   "type": "종목관찰",
+   "stock": "한화비전",
+   "theme": [
+    "보안",
+    "반도체",
+    "방산"
+   ],
+   "tag": "한화비전",
+   "note": "한화비전 3분기 영업이익 1,026억원으로 전년 대비 183% 증가했음. 영상보안 수익성이 개선됐고, 자회사 한화세미텍의 반도체 장비 매출도 115% 늘었음. 두 사업이 동시에 좋아지고 있어 실적 개선이 뚜렷함.",
+   "url": "https://www.threads.com/@leooon__r/post/DfMzDE_kv1W",
+   "images": []
+  },
+  {
+   "id": "DfM5l9GEmeS",
+   "date": "2026-11-01",
+   "time": "14:02",
+   "type": "종목관찰",
+   "stock": "원익홀딩스",
+   "theme": [
+    "로봇",
+    "반도체"
+   ],
+   "tag": "원익홀딩스",
+   "note": "원익홀딩스, 로봇손 기대에 본업 회복까지 붙었음. ① 실적이 돌아섰음 올해 1분기 영업적자 23억원 → 2분기 영업이익 128억원. 가스·반도체 장비 사업의 회복이 이어지는지 볼 구간임. ② 로봇손",
+   "url": "https://www.threads.com/@leooon__r/post/DfM5l9GEmeS",
+   "images": []
+  },
+  {
+   "id": "DfM8Xj9EiTf",
+   "date": "2026-11-01",
+   "time": "14:26",
+   "type": "종목관찰",
+   "stock": "나노신소재",
+   "theme": [],
+   "tag": "나노신소재",
+   "note": "한번더 안내려오나..?",
+   "url": "https://www.threads.com/@leooon__r/post/DfM8Xj9EiTf",
+   "images": []
+  },
+  {
+   "id": "DfM-6LkkiEW",
+   "date": "2026-11-01",
+   "time": "14:48",
+   "type": "종목관찰",
+   "stock": "GST",
+   "theme": [
+    "반도체",
+    "데이터센터"
+   ],
+   "tag": "GST",
+   "note": "📌 GST — 반도체 장비 실적에 액침냉각 성장성까지. 반도체 공장의 유해가스를 정화하는 '스크러버'와 공정 온도를 조절하는 '칠러'를 만드는 기업임. 여기에 AI 데이터센터용 액침냉각 사업을 키우",
+   "url": "https://www.threads.com/@leooon__r/post/DfM-6LkkiEW",
+   "images": [
+    "img/2026-11-01_DfM-6LkkiEW_0.jpg"
+   ]
+  },
+  {
+   "id": "DfM--szkoPj",
+   "date": "2026-11-01",
+   "time": "14:49",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "손절나면 아래서 다시잡기 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfM--szkoPj",
+   "images": []
+  },
+  {
+   "id": "DfNEc1FEgqW",
+   "date": "2026-11-01",
+   "time": "15:36",
+   "type": "종목관찰",
+   "stock": "알테오젠",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "알테오젠",
+   "note": "자리좋음",
+   "url": "https://www.threads.com/@leooon__r/post/DfNEc1FEgqW",
+   "images": []
+  },
+  {
+   "id": "DfONZE4kkNi",
+   "date": "2026-11-02",
+   "time": "02:14",
+   "type": "종목관찰",
+   "stock": "마이크로 컨텍솔",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "마이크로 컨텍솔",
+   "note": "왜 여기 멈춰있는걸까",
+   "url": "https://www.threads.com/@leooon__r/post/DfONZE4kkNi",
+   "images": []
+  },
+  {
+   "id": "DfQgxyiEr4P",
+   "date": "2026-11-02",
+   "time": "23:42",
+   "type": "종목관찰",
+   "stock": "에이치브이엠",
+   "theme": [],
+   "tag": "에이치브이엠",
+   "note": "너도 막 우주를 향해 그런거냐",
+   "url": "https://www.threads.com/@leooon__r/post/DfQgxyiEr4P",
+   "images": []
+  },
+  {
+   "id": "DfQlQiQkrRM",
+   "date": "2026-11-03",
+   "time": "00:21",
+   "type": "종목관찰",
+   "stock": "삼아 알미늄",
+   "theme": [],
+   "tag": "삼아 알미늄",
+   "note": "어우 넌 왜그래 무섭게",
+   "url": "https://www.threads.com/@leooon__r/post/DfQlQiQkrRM",
+   "images": []
+  },
+  {
+   "id": "DfQn4hmkrZA",
+   "date": "2026-11-03",
+   "time": "00:44",
+   "type": "종목관찰",
+   "stock": "삼아 알미늄",
+   "theme": [],
+   "tag": "삼아 알미늄",
+   "note": "규쌤한테 공포에사라고 배움 먼일인가 찾아보다조금 늦었다",
+   "url": "https://www.threads.com/@leooon__r/post/DfQn4hmkrZA",
+   "images": []
+  },
+  {
+   "id": "DfQt_WjEns-",
+   "date": "2026-11-03",
+   "time": "01:37",
+   "type": "종목관찰",
+   "stock": "코세스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "코세스",
+   "note": "이쁜놈 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfQt_WjEns-",
+   "images": []
+  },
+  {
+   "id": "DfQu29ekiDU",
+   "date": "2026-11-03",
+   "time": "01:45",
+   "type": "종목관찰",
+   "stock": "마이크로 컨텍솔",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "마이크로 컨텍솔",
+   "note": "왜 눈치만보는거니 어쩌니 하는 노래가있었는데",
+   "url": "https://www.threads.com/@leooon__r/post/DfQu29ekiDU",
+   "images": []
+  },
+  {
+   "id": "DfQwfMsErY_",
+   "date": "2026-11-03",
+   "time": "01:59",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "넵 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfQwfMsErY_",
+   "images": []
+  },
+  {
+   "id": "DfRcVQsEnRQ",
+   "date": "2026-11-03",
+   "time": "08:22",
+   "type": "종목관찰",
+   "stock": "심텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "심텍",
+   "note": "쭉쭉 가주세요",
+   "url": "https://www.threads.com/@leooon__r/post/DfRcVQsEnRQ",
+   "images": []
+  },
+  {
+   "id": "DfSETj4kkQh",
+   "date": "2026-11-03",
+   "time": "14:11",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "내일 갑니까",
+   "url": "https://www.threads.com/@leooon__r/post/DfSETj4kkQh",
+   "images": []
+  },
+  {
+   "id": "DfTASPUEuBI",
+   "date": "2026-11-03",
+   "time": "22:55",
+   "type": "종목관찰",
+   "stock": "프로티나",
+   "theme": [],
+   "tag": "프로티나",
+   "note": "이런것도 괜찮지않을까",
+   "url": "https://www.threads.com/@leooon__r/post/DfTASPUEuBI",
+   "images": []
+  },
+  {
+   "id": "DfTC4ygkgs8",
+   "date": "2026-11-03",
+   "time": "23:18",
+   "type": "종목관찰",
+   "stock": "심텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "심텍",
+   "note": "일단 슛",
+   "url": "https://www.threads.com/@leooon__r/post/DfTC4ygkgs8",
+   "images": []
+  },
+  {
+   "id": "DfTFEshEiue",
+   "date": "2026-11-03",
+   "time": "23:37",
+   "type": "종목관찰",
+   "stock": "루닛",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "루닛",
+   "note": "일단",
+   "url": "https://www.threads.com/@leooon__r/post/DfTFEshEiue",
+   "images": []
+  },
+  {
+   "id": "DfTIdnhkq7l",
+   "date": "2026-11-04",
+   "time": "00:07",
+   "type": "종목관찰",
+   "stock": "코세스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "코세스",
+   "note": "슈웃",
+   "url": "https://www.threads.com/@leooon__r/post/DfTIdnhkq7l",
+   "images": []
+  },
+  {
+   "id": "DfTV-DZEobB",
+   "date": "2026-11-04",
+   "time": "02:05",
+   "type": "종목관찰",
+   "stock": "프로티나",
+   "theme": [],
+   "tag": "프로티나",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/DfTV-DZEobB",
+   "images": []
+  },
+  {
+   "id": "DfT-2GFEoal",
+   "date": "2026-11-04",
+   "time": "08:02",
+   "type": "종목관찰",
+   "stock": "올릭스",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "올릭스",
+   "note": "올라가는거 보지말고 바닥을 보자",
+   "url": "https://www.threads.com/@leooon__r/post/DfT-2GFEoal",
+   "images": []
+  },
+  {
+   "id": "DfVmtK0kuSO",
+   "date": "2026-11-04",
+   "time": "23:10",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "어제는 쉬고싶었나봄",
+   "url": "https://www.threads.com/@leooon__r/post/DfVmtK0kuSO",
+   "images": []
+  },
+  {
+   "id": "DfVoBYcklT_",
+   "date": "2026-11-04",
+   "time": "23:21",
+   "type": "종목관찰",
+   "stock": "프로티나",
+   "theme": [],
+   "tag": "프로티나",
+   "note": "슈웃",
+   "url": "https://www.threads.com/@leooon__r/post/DfVoBYcklT_",
+   "images": []
+  },
+  {
+   "id": "DfVqGD-EhMH",
+   "date": "2026-11-04",
+   "time": "23:39",
+   "type": "종목관찰",
+   "stock": "피에스케이홀딩스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "피에스케이홀딩스",
+   "note": "내려간다아아아😵‍💫",
+   "url": "https://www.threads.com/@leooon__r/post/DfVqGD-EhMH",
+   "images": []
+  },
+  {
+   "id": "DfVuBmqEgUu",
+   "date": "2026-11-05",
+   "time": "00:14",
+   "type": "종목관찰",
+   "stock": "올릭스",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "올릭스",
+   "note": "줍자고😝",
+   "url": "https://www.threads.com/@leooon__r/post/DfVuBmqEgUu",
+   "images": []
+  },
+  {
+   "id": "DfXMGhikiIN",
+   "date": "2026-11-05",
+   "time": "13:56",
+   "type": "종목관찰",
+   "stock": "미코",
+   "theme": [],
+   "tag": "미코",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/DfXMGhikiIN",
+   "images": []
+  },
+  {
+   "id": "DfXWyltEnTX",
+   "date": "2026-11-05",
+   "time": "15:29",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "일",
+   "note": "내일은 일을 열심히하고 술을한잔해야긋다",
+   "url": "https://www.threads.com/@leooon__r/post/DfXWyltEnTX",
+   "images": []
+  },
+  {
+   "id": "DfYDdF-Essa",
+   "date": "2026-11-05",
+   "time": "21:59",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "미리미리 공부 해서머함 살려주세요 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfYDdF-Essa",
+   "images": [
+    "img/2026-11-05_DfYDdF-Essa_0.jpg",
+    "img/2026-11-05_DfYDdF-Essa_1.jpg"
+   ]
+  },
+  {
+   "id": "DfYKTqfkkvB",
+   "date": "2026-11-05",
+   "time": "22:59",
+   "type": "종목관찰",
+   "stock": "로킷헬스케어",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "로킷헬스케어",
+   "note": "혹시모르니까",
+   "url": "https://www.threads.com/@leooon__r/post/DfYKTqfkkvB",
+   "images": []
+  },
+  {
+   "id": "DfYLQeOErV9",
+   "date": "2026-11-05",
+   "time": "23:08",
+   "type": "종목관찰",
+   "stock": "롯데렌탈",
+   "theme": [],
+   "tag": "롯데렌탈",
+   "note": "왜죠❓ 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfYLQeOErV9",
+   "images": []
+  },
+  {
+   "id": "DfYNyJZEjRz",
+   "date": "2026-11-05",
+   "time": "23:30",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "아 원기옥이라 다른게 빠지는구나.. 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfYNyJZEjRz",
+   "images": []
+  },
+  {
+   "id": "DfYOxx7En5D",
+   "date": "2026-11-05",
+   "time": "23:38",
+   "type": "종목관찰",
+   "stock": "씨어스",
+   "theme": [],
+   "tag": "씨어스",
+   "note": "이건머...",
+   "url": "https://www.threads.com/@leooon__r/post/DfYOxx7En5D",
+   "images": []
+  },
+  {
+   "id": "DfYV6JCkstz",
+   "date": "2026-11-06",
+   "time": "00:41",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "깨끗한나라 상... 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfYV6JCkstz",
+   "images": []
+  },
+  {
+   "id": "DfcQMrckr6d",
+   "date": "2026-11-07",
+   "time": "13:08",
+   "type": "종목관찰",
+   "stock": "CJ ENM",
+   "theme": [
+    "엔터·미디어"
+   ],
+   "tag": "CJ ENM",
+   "note": "머가있네😝",
+   "url": "https://www.threads.com/@leooon__r/post/DfcQMrckr6d",
+   "images": []
+  },
+  {
+   "id": "DfcXTlZEskW",
+   "date": "2026-11-07",
+   "time": "14:10",
+   "type": "종목관찰",
+   "stock": "크래프톤",
+   "theme": [
+    "엔터·미디어"
+   ],
+   "tag": "크래프톤",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/DfcXTlZEskW",
+   "images": []
+  },
+  {
+   "id": "Dfd40Z5E2gr",
+   "date": "2026-11-08",
+   "time": "04:22",
+   "type": "종목관찰",
+   "stock": "삼양식품",
+   "theme": [],
+   "tag": "삼양식품",
+   "note": "월봉으로 봐야할듯 불닭은 여전히 잘 팔리고 있음. 삼양식품 3분기 실적 매출·영업이익 모두 분기 최대.",
+   "url": "https://www.threads.com/@leooon__r/post/Dfd40Z5E2gr",
+   "images": []
+  },
+  {
+   "id": "DfeAzXDkzI5",
+   "date": "2026-11-08",
+   "time": "05:32",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "ㅎㅎ 오래걸리네요 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfeAzXDkzI5",
+   "images": []
+  },
+  {
+   "id": "DfgPHxDktRr",
+   "date": "2026-11-09",
+   "time": "02:15",
+   "type": "종목관찰",
+   "stock": "한중 엔시에스",
+   "theme": [],
+   "tag": "한중 엔시에스",
+   "note": "내려왔다",
+   "url": "https://www.threads.com/@leooon__r/post/DfgPHxDktRr",
+   "images": []
+  },
+  {
+   "id": "DfhBGM1kvmj",
+   "date": "2026-11-09",
+   "time": "09:32",
+   "type": "종목관찰",
+   "stock": "루닛",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "루닛",
+   "note": "못먹어도 고?",
+   "url": "https://www.threads.com/@leooon__r/post/DfhBGM1kvmj",
+   "images": []
+  },
+  {
+   "id": "DfhOm3qEodI",
+   "date": "2026-11-09",
+   "time": "11:30",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "오늘 특징주라고 합니다 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI",
+   "images": [
+    "img/2026-11-09_DfhOm3qEodI_0.jpg",
+    "img/2026-11-09_DfhOm3qEodI_1.jpg"
+   ]
+  },
+  {
+   "id": "DfhVgPjksTl",
+   "date": "2026-11-09",
+   "time": "12:30",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "ㅎㅎ 진짜루요? 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfhVgPjksTl",
+   "images": []
+  },
+  {
+   "id": "DfhcZ3REkgp",
+   "date": "2026-11-09",
+   "time": "13:31",
+   "type": "종목관찰",
+   "stock": "에코프로에이치엔",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "에코프로에이치엔",
+   "note": "밀지마라",
+   "url": "https://www.threads.com/@leooon__r/post/DfhcZ3REkgp",
+   "images": []
+  },
+  {
+   "id": "DfhkUT5kuvE",
+   "date": "2026-11-09",
+   "time": "14:40",
+   "type": "종목관찰",
+   "stock": "바이오노트",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "바이오노트",
+   "note": "매출보다 이익이 더 빠르게 늘어나는 기업. 반려동물 진단업체 '바이오노트'.",
+   "url": "https://www.threads.com/@leooon__r/post/DfhkUT5kuvE",
+   "images": [
+    "img/2026-11-09_DfhkUT5kuvE_0.jpg"
+   ]
+  },
+  {
+   "id": "DficDhTEo4B",
+   "date": "2026-11-09",
+   "time": "22:47",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "공부",
+   "url": "https://www.threads.com/@leooon__r/post/DficDhTEo4B",
+   "images": [
+    "img/2026-11-09_DficDhTEo4B_0.jpg"
+   ]
+  },
+  {
+   "id": "DfinpjgEiDk",
+   "date": "2026-11-10",
+   "time": "00:28",
+   "type": "종목관찰",
+   "stock": "루닛",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "루닛",
+   "note": "어트케 투고를?",
+   "url": "https://www.threads.com/@leooon__r/post/DfinpjgEiDk",
+   "images": []
+  },
+  {
+   "id": "DfiyDxXkiRz",
+   "date": "2026-11-10",
+   "time": "01:59",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "전진할꺼니",
+   "url": "https://www.threads.com/@leooon__r/post/DfiyDxXkiRz",
+   "images": []
+  },
+  {
+   "id": "DfjLq6Xkm_8",
+   "date": "2026-11-10",
+   "time": "05:43",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "로봇 출발",
+   "url": "https://www.threads.com/@leooon__r/post/DfjLq6Xkm_8",
+   "images": []
+  },
+  {
+   "id": "DfjPnOwEpl3",
+   "date": "2026-11-10",
+   "time": "06:17",
+   "type": "종목관찰",
+   "stock": "한양디지텍",
+   "theme": [],
+   "tag": "한양디지텍",
+   "note": "그런거니..",
+   "url": "https://www.threads.com/@leooon__r/post/DfjPnOwEpl3",
+   "images": []
+  },
+  {
+   "id": "DfjeACJkhRp",
+   "date": "2026-11-10",
+   "time": "08:23",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "AI주가 흔들려도 앤트로픽은 상장 준비 중. 11월 19~20일 나스닥 상장 목표로 거론. 국내 연결고리는 SK텔레콤 등.",
+   "url": "https://www.threads.com/@leooon__r/post/DfjeACJkhRp",
+   "images": []
+  },
+  {
+   "id": "DfkNfpGEhqL",
+   "date": "2026-11-10",
+   "time": "15:18",
+   "type": "테마",
+   "stock": "",
+   "theme": [
+    "전력·전선",
+    "데이터센터"
+   ],
+   "tag": "데이터센터",
+   "note": "데이터센터｜운영·건설·전력·냉각. AI 서버가 늘어나면 센터를 짓고, 전기를 공급하고, 열을 식히는 기업까지 연결. NHN 3분기 영업이익 588억원(+112.6%).",
+   "url": "https://www.threads.com/@leooon__r/post/DfkNfpGEhqL",
+   "images": []
+  },
+  {
+   "id": "DfkPjcRkmqu",
+   "date": "2026-11-10",
+   "time": "15:36",
+   "type": "테마",
+   "stock": "",
+   "theme": [
+    "보안"
+   ],
+   "tag": "보안",
+   "note": "보안｜접근제어·인증·데이터 보호. 해킹 사고가 반복되면 기업·금융기관의 보안 점검·시스템 교체 필요성 확대.",
+   "url": "https://www.threads.com/@leooon__r/post/DfkPjcRkmqu",
+   "images": [
+    "img/2026-11-10_DfkPjcRkmqu_0.jpg"
+   ]
+  },
+  {
+   "id": "DflUgpPEi9J",
+   "date": "2026-11-11",
+   "time": "01:39",
+   "type": "종목관찰",
+   "stock": "루닛",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "루닛",
+   "note": "그만내려가.. 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DflUgpPEi9J",
+   "images": []
+  },
+  {
+   "id": "DflWU-Fkp_4",
+   "date": "2026-11-11",
+   "time": "01:54",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "다섯가지힘이 하나로 모이면.. 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DflWU-Fkp_4",
+   "images": []
+  },
+  {
+   "id": "DflZne1EijL",
+   "date": "2026-11-11",
+   "time": "02:23",
+   "type": "테마",
+   "stock": "",
+   "theme": [
+    "항공"
+   ],
+   "tag": "항공",
+   "note": "항공｜유가·환율·여객수요. 유가가 내려가면 항공사 연료비 부담 감소. 대한항공·아시아나항공.",
+   "url": "https://www.threads.com/@leooon__r/post/DflZne1EijL",
+   "images": []
+  },
+  {
+   "id": "Dflkc84Ejhg",
+   "date": "2026-11-11",
+   "time": "03:58",
+   "type": "종목관찰",
+   "stock": "HT로보틱스",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "HT로보틱스",
+   "note": "고만쉬고 파이팅해볼꺼니",
+   "url": "https://www.threads.com/@leooon__r/post/Dflkc84Ejhg",
+   "images": []
+  },
+  {
+   "id": "DflollGEjt-",
+   "date": "2026-11-11",
+   "time": "04:34",
+   "type": "종목관찰",
+   "stock": "루닛",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "루닛",
+   "note": "껄껄껄....",
+   "url": "https://www.threads.com/@leooon__r/post/DflollGEjt-",
+   "images": []
+  },
+  {
+   "id": "DfnspT2ktCi",
+   "date": "2026-11-11",
+   "time": "23:48",
+   "type": "종목관찰",
+   "stock": "해성 디에스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "해성 디에스",
+   "note": "오늘 해볼꺼니",
+   "url": "https://www.threads.com/@leooon__r/post/DfnspT2ktCi",
+   "images": []
+  },
+  {
+   "id": "DfoCPXHEtg1",
+   "date": "2026-11-12",
+   "time": "02:57",
+   "type": "종목관찰",
+   "stock": "해성 디에스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "해성 디에스",
+   "note": "적당한 파이팅이었구요",
+   "url": "https://www.threads.com/@leooon__r/post/DfoCPXHEtg1",
+   "images": []
+  },
+  {
+   "id": "DfoV41NkgYM",
+   "date": "2026-11-12",
+   "time": "05:48",
+   "type": "종목관찰",
+   "stock": "엘리스",
+   "theme": [],
+   "tag": "엘리스",
+   "note": "나도 엘리스를 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfoV41NkgYM",
+   "images": []
+  },
+  {
+   "id": "DfoZk4MkvN3",
+   "date": "2026-11-12",
+   "time": "06:21",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "threads.com/share… 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfoZk4MkvN3",
+   "images": []
+  },
+  {
+   "id": "DfolWgVEqco",
+   "date": "2026-11-12",
+   "time": "08:03",
+   "type": "종목관찰",
+   "stock": "심텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "심텍",
+   "note": "이정도면 충분한것같은 느낌",
+   "url": "https://www.threads.com/@leooon__r/post/DfolWgVEqco",
+   "images": []
+  },
+  {
+   "id": "Dfoy2-ZElrV",
+   "date": "2026-11-12",
+   "time": "10:01",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "오늘의종목들",
+   "url": "https://www.threads.com/@leooon__r/post/Dfoy2-ZElrV",
+   "images": [
+    "img/2026-11-12_Dfoy2-ZElrV_0.jpg"
+   ]
+  },
+  {
+   "id": "DfpUhRfEu3f",
+   "date": "2026-11-12",
+   "time": "14:56",
+   "type": "종목관찰",
+   "stock": "sk버이오팜",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "sk버이오팜",
+   "note": "💊 SK바이오팜, 엑스코프리가 벌고 다음 신약이 키운다. 3분기 매출 2,584억원(+34.8%)",
+   "url": "https://www.threads.com/@leooon__r/post/DfpUhRfEu3f",
+   "images": [
+    "img/2026-11-12_DfpUhRfEu3f_0.jpg"
+   ]
+  },
+  {
+   "id": "DfqdirPEmQ1",
+   "date": "2026-11-13",
+   "time": "01:34",
+   "type": "종목관찰",
+   "stock": "비나텍",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "비나텍",
+   "note": "간절히 빌면 가지않을ㅋ까",
+   "url": "https://www.threads.com/@leooon__r/post/DfqdirPEmQ1",
+   "images": []
+  },
+  {
+   "id": "DfrMJB_EjtW",
+   "date": "2026-11-13",
+   "time": "08:21",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "",
+   "note": "오픈엣지 오늘 앙까였는데.. 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfrMJB_EjtW",
+   "images": []
+  },
+  {
+   "id": "DfrQVgTkjCu",
+   "date": "2026-11-13",
+   "time": "08:58",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "틀릴수있으니 정확한건 공시를 다시한번씩 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DfrQVgTkjCu",
+   "images": []
+  },
+  {
+   "id": "Dfr3LYakhqu",
+   "date": "2026-11-13",
+   "time": "14:37",
+   "type": "종목관찰",
+   "stock": "큐리오시스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "큐리오시스",
+   "note": "이것도 관심가지고 지켜봐야할듯",
+   "url": "https://www.threads.com/@leooon__r/post/Dfr3LYakhqu",
+   "images": []
+  },
+  {
+   "id": "DfswxaIkpip",
+   "date": "2026-11-13",
+   "time": "23:00",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "한번씩 봐두기",
+   "url": "https://www.threads.com/@leooon__r/post/DfswxaIkpip",
+   "images": [
+    "img/2026-11-13_DfswxaIkpip_0.jpg"
+   ]
+  },
+  {
+   "id": "DfuEjGuklp9",
+   "date": "2026-11-14",
+   "time": "11:12",
+   "type": "종목관찰",
+   "stock": "파이오링크",
+   "theme": [
+    "보안"
+   ],
+   "tag": "파이오링크",
+   "note": "이런식으로도 한번 보면어떨까",
+   "url": "https://www.threads.com/@leooon__r/post/DfuEjGuklp9",
+   "images": []
+  },
+  {
+   "id": "DfukBGCEi5p",
+   "date": "2026-11-14",
+   "time": "15:47",
+   "type": "종목관찰",
+   "stock": "심텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "심텍",
+   "note": "이제 가나?",
+   "url": "https://www.threads.com/@leooon__r/post/DfukBGCEi5p",
+   "images": []
+  },
+  {
+   "id": "Dfy8lqMEqx7",
+   "date": "2026-11-16",
+   "time": "08:39",
+   "type": "종목관찰",
+   "stock": "피노",
+   "theme": [],
+   "tag": "피노",
+   "note": "이것도 이쁘긴한데",
+   "url": "https://www.threads.com/@leooon__r/post/Dfy8lqMEqx7",
+   "images": []
+  },
+  {
+   "id": "Dfznf0vkvjC",
+   "date": "2026-11-16",
+   "time": "14:54",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "만난다면?",
+   "url": "https://www.threads.com/@leooon__r/post/Dfznf0vkvjC",
+   "images": []
+  },
+  {
+   "id": "Df0XYjeE7cc",
+   "date": "2026-11-16",
+   "time": "21:52",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "힘을 내자",
+   "url": "https://www.threads.com/@leooon__r/post/Df0XYjeE7cc",
+   "images": [
+    "img/2026-11-16_Df0XYjeE7cc_0.jpg"
+   ]
+  },
+  {
+   "id": "Df0mt1bkoUQ",
+   "date": "2026-11-17",
+   "time": "00:06",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "대체 먼 장이여..",
+   "url": "https://www.threads.com/@leooon__r/post/Df0mt1bkoUQ",
+   "images": []
+  },
+  {
+   "id": "Df0rvzREm_w",
+   "date": "2026-11-17",
+   "time": "00:50",
+   "type": "종목관찰",
+   "stock": "피노",
+   "theme": [],
+   "tag": "피노",
+   "note": "이쁘다고..",
+   "url": "https://www.threads.com/@leooon__r/post/Df0rvzREm_w",
+   "images": []
+  },
+  {
+   "id": "Df091hBkjxm",
+   "date": "2026-11-17",
+   "time": "03:28",
+   "type": "종목관찰",
+   "stock": "혜인",
+   "theme": [],
+   "tag": "혜인",
+   "note": "넌 이름은 이쁘다고 해두자 칼손절할것 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/Df091hBkjxm",
+   "images": []
+  },
+  {
+   "id": "Df1I893knJf",
+   "date": "2026-11-17",
+   "time": "05:05",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "도망쳐!!!! 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/Df1I893knJf",
+   "images": []
+  },
+  {
+   "id": "Df29lySE1Nq",
+   "date": "2026-11-17",
+   "time": "22:05",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/Df29lySE1Nq",
+   "images": [
+    "img/2026-11-17_Df29lySE1Nq_0.jpg"
+   ]
+  },
+  {
+   "id": "Df3RGcOklJe",
+   "date": "2026-11-18",
+   "time": "00:55",
+   "type": "종목관찰",
+   "stock": "삼성 E&A",
+   "theme": [],
+   "tag": "삼성 E&A",
+   "note": "여긴어쩐일로",
+   "url": "https://www.threads.com/@leooon__r/post/Df3RGcOklJe",
+   "images": []
+  },
+  {
+   "id": "Df3SekqkrbB",
+   "date": "2026-11-18",
+   "time": "01:07",
+   "type": "종목관찰",
+   "stock": "심텍",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "심텍",
+   "note": "너 분위기파악 못하고..",
+   "url": "https://www.threads.com/@leooon__r/post/Df3SekqkrbB",
+   "images": []
+  },
+  {
+   "id": "Df3bLuFkpFU",
+   "date": "2026-11-18",
+   "time": "02:23",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "후진으로 어디까지가..",
+   "url": "https://www.threads.com/@leooon__r/post/Df3bLuFkpFU",
+   "images": []
+  },
+  {
+   "id": "Df3zYE3kqOW",
+   "date": "2026-11-18",
+   "time": "05:55",
+   "type": "종목관찰",
+   "stock": "지슨",
+   "theme": [
+    "보안"
+   ],
+   "tag": "지슨",
+   "note": "???",
+   "url": "https://www.threads.com/@leooon__r/post/Df3zYE3kqOW",
+   "images": []
+  },
+  {
+   "id": "Df30tP0EpvJ",
+   "date": "2026-11-18",
+   "time": "06:06",
+   "type": "종목관찰",
+   "stock": "지슨",
+   "theme": [
+    "보안"
+   ],
+   "tag": "지슨",
+   "note": "지라ㄹ났네 ㅡㅡ",
+   "url": "https://www.threads.com/@leooon__r/post/Df30tP0EpvJ",
+   "images": []
+  },
+  {
+   "id": "Df6C7LuEmys",
+   "date": "2026-11-19",
+   "time": "02:49",
+   "type": "종목관찰",
+   "stock": "CJ ENM",
+   "theme": [
+    "엔터·미디어"
+   ],
+   "tag": "CJ ENM",
+   "note": "이렇게 가는건 생각못했지..🙃",
+   "url": "https://www.threads.com/@leooon__r/post/Df6C7LuEmys",
+   "images": []
+  },
+  {
+   "id": "Df6FFvpkhMP",
+   "date": "2026-11-19",
+   "time": "03:08",
+   "type": "종목관찰",
+   "stock": "전진건설로봇",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "전진건설로봇",
+   "note": "전진하려면 후진을 해야하는구나",
+   "url": "https://www.threads.com/@leooon__r/post/Df6FFvpkhMP",
+   "images": []
+  },
+  {
+   "id": "Df6K4svksyz",
+   "date": "2026-11-19",
+   "time": "03:58",
+   "type": "종목관찰",
+   "stock": "지슨",
+   "theme": [
+    "보안"
+   ],
+   "tag": "지슨",
+   "note": "지랄병 완치😝",
+   "url": "https://www.threads.com/@leooon__r/post/Df6K4svksyz",
+   "images": []
+  },
+  {
+   "id": "Df6o1pgktsS",
+   "date": "2026-11-19",
+   "time": "08:20",
+   "type": "종목관찰",
+   "stock": "JYP",
+   "theme": [
+    "항공",
+    "엔터·미디어"
+   ],
+   "tag": "JYP",
+   "note": "언제까지 옆으로 기어..",
+   "url": "https://www.threads.com/@leooon__r/post/Df6o1pgktsS",
+   "images": []
+  },
+  {
+   "id": "Df7Q4TzEj-7",
+   "date": "2026-11-19",
+   "time": "14:10",
+   "type": "종목관찰",
+   "stock": "RF머트리얼즈",
+   "theme": [
+    "광통신"
+   ],
+   "tag": "RF머트리얼즈",
+   "note": "db안하고 바로갈것같은 한20% 못먹나..",
+   "url": "https://www.threads.com/@leooon__r/post/Df7Q4TzEj-7",
+   "images": []
+  },
+  {
+   "id": "DgC_0QOkul-",
+   "date": "2026-11-22",
+   "time": "14:15",
+   "type": "종목관찰",
+   "stock": "지투지바이오",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "지투지바이오",
+   "note": "이런건 좀 오반가?",
+   "url": "https://www.threads.com/@leooon__r/post/DgC_0QOkul-",
+   "images": []
+  },
+  {
+   "id": "DgEG0nDEuii",
+   "date": "2026-11-23",
+   "time": "00:35",
+   "type": "종목관찰",
+   "stock": "지슨",
+   "theme": [
+    "보안"
+   ],
+   "tag": "지슨",
+   "note": "너어는 진짜 최고다💀",
+   "url": "https://www.threads.com/@leooon__r/post/DgEG0nDEuii",
+   "images": []
+  },
+  {
+   "id": "DgENVEdkn4Q",
+   "date": "2026-11-23",
+   "time": "01:32",
+   "type": "종목관찰",
+   "stock": "가온전선",
+   "theme": [
+    "전력·전선"
+   ],
+   "tag": "가온전선",
+   "note": "돌파할꺼니?",
+   "url": "https://www.threads.com/@leooon__r/post/DgENVEdkn4Q",
+   "images": []
+  },
+  {
+   "id": "DgEWSU9Eoz4",
+   "date": "2026-11-23",
+   "time": "02:51",
+   "type": "종목관찰",
+   "stock": "레인보우로보틱스",
+   "theme": [
+    "로봇"
+   ],
+   "tag": "레인보우로보틱스",
+   "note": "1프로손절에 4~5프로 먹기가능?",
+   "url": "https://www.threads.com/@leooon__r/post/DgEWSU9Eoz4",
+   "images": []
+  },
+  {
+   "id": "DgEYvsmkhEM",
+   "date": "2026-11-23",
+   "time": "03:12",
+   "type": "종목관찰",
+   "stock": "안랩",
+   "theme": [
+    "보안"
+   ],
+   "tag": "안랩",
+   "note": "강하다",
+   "url": "https://www.threads.com/@leooon__r/post/DgEYvsmkhEM",
+   "images": []
+  },
+  {
+   "id": "DgEog5DkocU",
+   "date": "2026-11-23",
+   "time": "05:30",
+   "type": "종목관찰",
+   "stock": "지투지바이오",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "지투지바이오",
+   "note": "투지넘치는 나비였다🦋",
+   "url": "https://www.threads.com/@leooon__r/post/DgEog5DkocU",
+   "images": []
+  },
+  {
+   "id": "DgGaQJJkzwF",
+   "date": "2026-11-23",
+   "time": "22:04",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "오늘도 화이팅",
+   "url": "https://www.threads.com/@leooon__r/post/DgGaQJJkzwF",
+   "images": [
+    "img/2026-11-23_DgGaQJJkzwF_0.jpg"
+   ]
+  },
+  {
+   "id": "DgGgbdjklzD",
+   "date": "2026-11-23",
+   "time": "22:58",
+   "type": "종목관찰",
+   "stock": "다원넥스뷰",
+   "theme": [],
+   "tag": "다원넥스뷰",
+   "note": "너무 멋지게생김",
+   "url": "https://www.threads.com/@leooon__r/post/DgGgbdjklzD",
+   "images": []
+  },
+  {
+   "id": "DgG5H2cEnXV",
+   "date": "2026-11-24",
+   "time": "02:33",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "인간시대의 끝이 도래했..",
+   "url": "https://www.threads.com/@leooon__r/post/DgG5H2cEnXV",
+   "images": []
+  },
+  {
+   "id": "DgG83-FEoqX",
+   "date": "2026-11-24",
+   "time": "03:06",
+   "type": "종목관찰",
+   "stock": "NHN",
+   "theme": [],
+   "tag": "NHN",
+   "note": "혹시 반등할생각있니?",
+   "url": "https://www.threads.com/@leooon__r/post/DgG83-FEoqX",
+   "images": []
+  },
+  {
+   "id": "DgHNLvbkgym",
+   "date": "2026-11-24",
+   "time": "05:29",
+   "type": "종목관찰",
+   "stock": "snt다이나믹스",
+   "theme": [],
+   "tag": "snt다이나믹스",
+   "note": "120선 돌파가능?",
+   "url": "https://www.threads.com/@leooon__r/post/DgHNLvbkgym",
+   "images": []
+  },
+  {
+   "id": "DgISkArkg9j",
+   "date": "2026-11-24",
+   "time": "15:35",
+   "type": "종목관찰",
+   "stock": "해성 디에스",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "해성 디에스",
+   "note": "좋아보임",
+   "url": "https://www.threads.com/@leooon__r/post/DgISkArkg9j",
+   "images": []
+  },
+  {
+   "id": "DgLi1YnExj3",
+   "date": "2026-11-25",
+   "time": "21:55",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [],
+   "tag": "뉴스 요약",
+   "note": "한번씩 봅시다!!",
+   "url": "https://www.threads.com/@leooon__r/post/DgLi1YnExj3",
+   "images": [
+    "img/2026-11-25_DgLi1YnExj3_0.jpg"
+   ]
+  },
+  {
+   "id": "DgMCfCAEhU5",
+   "date": "2026-11-26",
+   "time": "02:31",
+   "type": "종목관찰",
+   "stock": "지투지바이오",
+   "theme": [
+    "바이오·제약"
+   ],
+   "tag": "지투지바이오",
+   "note": "나비아니고 배트맨하자",
+   "url": "https://www.threads.com/@leooon__r/post/DgMCfCAEhU5",
+   "images": []
+  },
+  {
+   "id": "DgNINm8EgCc",
+   "date": "2026-11-26",
+   "time": "12:41",
+   "type": "종목관찰",
+   "stock": "비나텍",
+   "theme": [
+    "이차전지"
+   ],
+   "tag": "비나텍",
+   "note": "주봉이 맘에듬",
+   "url": "https://www.threads.com/@leooon__r/post/DgNINm8EgCc",
+   "images": []
+  },
+  {
+   "id": "DgNWu92Eqqu",
+   "date": "2026-11-26",
+   "time": "14:48",
+   "type": "종목관찰",
+   "stock": "엑시콘",
+   "theme": [
+    "반도체"
+   ],
+   "tag": "엑시콘",
+   "note": "라인깨고 내려가면 먼길돌아가니 올라가는거 보고사던지 짧게 끊던지",
+   "url": "https://www.threads.com/@leooon__r/post/DgNWu92Eqqu",
+   "images": []
+  },
+  {
+   "id": "DgOHnFSE2W5",
+   "date": "2026-11-26",
+   "time": "21:55",
+   "type": "뉴스·정세",
+   "stock": "",
+   "theme": [
+    "금융"
+   ],
+   "tag": "뉴스 요약",
+   "note": "한국은행은 기준금리를 연 3.25%로 올렸고, 증안펀드는 29일 긴급회의. 미국 증시는 26일 추수감사절 휴장.",
+   "url": "https://www.threads.com/@leooon__r/post/DgOHnFSE2W5",
+   "images": [
+    "img/2026-11-26_DgOHnFSE2W5_0.jpg"
+   ]
+  },
+  {
+   "id": "DgObmJKEtsN",
+   "date": "2026-11-27",
+   "time": "00:49",
+   "type": "종목관찰",
+   "stock": "NHN",
+   "theme": [],
+   "tag": "NHN",
+   "note": "다 생각이 있었구나",
+   "url": "https://www.threads.com/@leooon__r/post/DgObmJKEtsN",
+   "images": []
+  },
+  {
+   "id": "DgOgsgkkoYk",
+   "date": "2026-11-27",
+   "time": "01:34",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "아이고 우리 지선생님!😝",
+   "url": "https://www.threads.com/@leooon__r/post/DgOgsgkkoYk",
+   "images": []
+  },
+  {
+   "id": "DgQAaRjEtFU",
+   "date": "2026-11-27",
+   "time": "15:30",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "하나씩 생각해봅시다 차트는 주봉으로보면 먼가 크고 아름답지만.. 영업이익.. 왜저래요. 패스",
+   "url": "https://www.threads.com/@leooon__r/post/DgQAaRjEtFU",
+   "images": []
+  },
+  {
+   "id": "DgQtKcfEkXb",
+   "date": "2026-11-27",
+   "time": "22:01",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "종목을 섞어서 올려서 다시😭 바닥을 벗어나보려는것같긴하지만 너무못버는것같아서.. 일단패스",
+   "url": "https://www.threads.com/@leooon__r/post/DgQtKcfEkXb",
+   "images": []
+  },
+  {
+   "id": "DgQwLKOEkqU",
+   "date": "2026-11-27",
+   "time": "22:28",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "",
+   "url": "https://www.threads.com/@leooon__r/post/DgQwLKOEkqU",
+   "images": []
+  },
+  {
+   "id": "DgQ1LPrknzS",
+   "date": "2026-11-27",
+   "time": "23:11",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [
+    "광통신"
+   ],
+   "tag": "",
+   "note": "정신차리고 보니 우리로는 좋음",
+   "url": "https://www.threads.com/@leooon__r/post/DgQ1LPrknzS",
+   "images": []
+  },
+  {
+   "id": "DgQ_WuSkh6U",
+   "date": "2026-11-28",
+   "time": "00:40",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "짝궁뎅이만들고 간다",
+   "url": "https://www.threads.com/@leooon__r/post/DgQ_WuSkh6U",
+   "images": [
+    "img/2026-11-28_DgQ_WuSkh6U_0.jpg"
+   ]
+  },
+  {
+   "id": "DgSgeYfEre4",
+   "date": "2026-11-28",
+   "time": "14:49",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "12월은 좀 잘하자",
+   "url": "https://www.threads.com/@leooon__r/post/DgSgeYfEre4",
+   "images": [
+    "img/2026-11-28_DgSgeYfEre4_0.jpg"
+   ]
+  },
+  {
+   "id": "DgWW03GEvf7",
+   "date": "2026-11-30",
+   "time": "02:42",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [
+    "광통신"
+   ],
+   "tag": "",
+   "note": "좋음 코위버는 아쉬움 1 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DgWW03GEvf7",
+   "images": [
+    "img/2026-11-30_DgWW03GEvf7_0.jpg",
+    "img/2026-11-30_DgWW03GEvf7_1.jpg",
+    "img/2026-11-30_DgWW03GEvf7_2.jpg"
+   ]
+  },
+  {
+   "id": "DgWaKjXkvKo",
+   "date": "2026-11-30",
+   "time": "03:11",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "이제 돌리십니까",
+   "url": "https://www.threads.com/@leooon__r/post/DgWaKjXkvKo",
+   "images": [
+    "img/2026-11-30_DgWaKjXkvKo_0.jpg"
+   ]
+  },
+  {
+   "id": "DgWiNL-EvxA",
+   "date": "2026-11-30",
+   "time": "04:21",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "지선생님 40%돌파",
+   "url": "https://www.threads.com/@leooon__r/post/DgWiNL-EvxA",
+   "images": [
+    "img/2026-11-30_DgWiNL-EvxA_0.jpg",
+    "img/2026-11-30_DgWiNL-EvxA_1.jpg"
+   ]
+  },
+  {
+   "id": "DgWoNS1kvcs",
+   "date": "2026-11-30",
+   "time": "05:13",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "사칭도있나요ㅋㅋ 2 / 2",
+   "url": "https://www.threads.com/@leooon__r/post/DgWoNS1kvcs",
+   "images": []
+  },
+  {
+   "id": "DgXAMJWkvFK",
+   "date": "2026-11-30",
+   "time": "08:43",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "드디어 시작인가",
+   "url": "https://www.threads.com/@leooon__r/post/DgXAMJWkvFK",
+   "images": [
+    "img/2026-11-30_DgXAMJWkvFK_0.jpg"
+   ]
+  },
+  {
+   "id": "DgXIgIIEphr",
+   "date": "2026-11-30",
+   "time": "09:56",
+   "type": "시황·메모",
+   "stock": "",
+   "theme": [],
+   "tag": "",
+   "note": "먾이도 올랐다",
+   "url": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr",
+   "images": [
+    "img/2026-11-30_DgXIgIIEphr_0.jpg"
+   ]
+  }
+ ],
+ "stocks": [
+  {
+   "name": "엑스게이트",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.99,
+     "note": "EU 양자내성암호 의무화 추진",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "아이씨티케이",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.97,
+     "note": "EU 양자내성암호 의무화 추진",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "한국첨단소재",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.83,
+     "note": "EU 양자내성암호 의무화 추진",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "씨메스로보틱스",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.98,
+     "note": "휴머노이드 양산 기대",
+     "theme": "로봇",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "인탑스",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.94,
+     "note": "휴머노이드 양산 기대",
+     "theme": "로봇",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "인디에프",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.88,
+     "note": "김정은 방중 소식",
+     "theme": "남북경협",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "남북경협"
+   ]
+  },
+  {
+   "name": "좋은사람들",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 29.73,
+     "note": "김정은 방중 소식",
+     "theme": "남북경협",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "남북경협"
+   ]
+  },
+  {
+   "name": "코위버",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 25.33,
+     "note": "",
+     "theme": "광통신",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "광통신"
+   ]
+  },
+  {
+   "name": "우리로",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 18.68,
+     "note": "",
+     "theme": "광통신",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "광통신"
+   ]
+  },
+  {
+   "name": "아톤",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 26.68,
+     "note": "",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "드림시큐리티",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 24.44,
+     "note": "",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "에스코",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 18.13,
+     "note": "",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 11.44,
+     "note": "",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "삼현",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 13.72,
+     "note": "",
+     "theme": "로봇",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "레인보우로보틱스",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 7.91,
+     "note": "",
+     "theme": "로봇",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "가온전선",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 17.31,
+     "note": "",
+     "theme": "전력·금융",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "전력·금융"
+   ]
+  },
+  {
+   "name": "한국금융지주",
+   "appearances": [
+    {
+     "date": "2026-11-30",
+     "pct": 11.89,
+     "note": "",
+     "theme": "전력·금융",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "전력·금융"
+   ]
+  },
+  {
+   "name": "아시아나IDT",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.99,
+     "note": "항공 IT 계열사 재편·통합 시너지 기대",
+     "theme": "항공",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "항공"
+   ]
+  },
+  {
+   "name": "머큐리",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.99,
+     "note": "AI 광통신 수요·3분기 실적 개선",
+     "theme": "광통신",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "광통신"
+   ]
+  },
+  {
+   "name": "박셀바이오",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.97,
+     "note": "CAR-T 등 연구 성과 발표·전임상 단계",
+     "theme": "바이오·제약",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "바이오·제약"
+   ]
+  },
+  {
+   "name": "노을",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.96,
+     "note": "27.5억원 유상증자 납입·경영 개선 기대",
+     "theme": "바이오·제약",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "바이오·제약"
+   ]
+  },
+  {
+   "name": "한싹",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.87,
+     "note": "금융권 해킹 이슈·보안 투자 확대 기대",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "파이온엑스",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.94,
+     "note": "경영권 매각·신규 자금 유입 기대",
+     "theme": "수급·경영권",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "수급·경영권"
+   ]
+  },
+  {
+   "name": "에코캡",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.9,
+     "note": "저가 매수·단기 수급 집중",
+     "theme": "수급·경영권",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "수급·경영권"
+   ]
+  },
+  {
+   "name": "셈에이지",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.96,
+     "note": "뚜렷한 신규 공시 없이 단기 매수세",
+     "theme": "수급·경영권",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "수급·경영권"
+   ]
+  },
+  {
+   "name": "오가닉티코스메틱",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 29.96,
+     "note": "뚜렷한 신규 공시 없이 수급 집중",
+     "theme": "수급·경영권",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "수급·경영권"
+   ]
+  },
+  {
+   "name": "RFHIC",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 14.11,
+     "note": "3분기 영업익 YoY +194.3%·방산·통신 성장 전망",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "심텍",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 6.84,
+     "note": "저가 매수·기판주 반등",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "주성엔지니어링",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 6.7,
+     "note": "장비주 반등",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "이오테크닉스",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 6.0,
+     "note": "장비주 동반 강세",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "한진칼",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 5.81,
+     "note": "호반그룹·조원태 회장 지분 경쟁",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "SK바이오사이언스",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": 5.21,
+     "note": "3분기 매출 증가·영업손실 축소",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체"
+   ]
+  },
+  {
+   "name": "에드바이오텍",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": -29.94,
+     "note": "전환사채 잠재 매물·소수계좌 매도 집중 우려",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "씨젠",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": -20.0,
+     "note": "3분기 영업이익 시장 기대치 하회",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "알테오젠",
+   "appearances": [
+    {
+     "date": "2026-11-09",
+     "pct": -16.01,
+     "note": "미국 약가협상 규정 변경·SC 로열티 우려",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "name": "반도체",
+   "count": 37
+  },
+  {
+   "name": "보안",
+   "count": 19
+  },
+  {
+   "name": "로봇",
+   "count": 18
+  },
+  {
+   "name": "바이오·제약",
+   "count": 17
+  },
+  {
+   "name": "광통신",
+   "count": 9
+  },
+  {
+   "name": "이차전지",
+   "count": 7
+  },
+  {
+   "name": "항공",
+   "count": 6
+  },
+  {
+   "name": "양자보안",
+   "count": 6
+  },
+  {
+   "name": "엔터·미디어",
+   "count": 5
+  },
+  {
+   "name": "남북경협",
+   "count": 5
+  },
+  {
+   "name": "수급·경영권",
+   "count": 4
+  },
+  {
+   "name": "하락",
+   "count": 3
+  },
+  {
+   "name": "데이터센터",
+   "count": 2
+  },
+  {
+   "name": "전력·전선",
+   "count": 2
+  },
+  {
+   "name": "전력·금융",
+   "count": 2
+  },
+  {
+   "name": "원전",
+   "count": 1
+  },
+  {
+   "name": "방산",
+   "count": 1
+  },
+  {
+   "name": "금융",
+   "count": 1
+  }
+ ]
+}
