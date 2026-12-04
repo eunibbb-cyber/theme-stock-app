@@ -28,7 +28,7 @@
    "source": "https://www.etoday.co.kr/news/view/2657133",
    "themes": [
     {
-     "theme": "양자보안(PQC)",
+     "theme": "양자보안",
      "catalyst": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
      "stocks": [
       {
@@ -154,7 +154,7 @@
      ]
     },
     {
-     "theme": "초전도체·소재",
+     "theme": "초전도체",
      "stocks": [
       {
        "name": "그린리소스",
@@ -3141,16 +3141,152 @@
  ],
  "stocks": [
   {
-   "name": "엑스게이트",
+   "name": "라닉스",
    "appearances": [
     {
-     "date": "2026-11-30",
+     "date": "2026-12-04",
      "pct": 29.99,
-     "note": "EU 양자내성암호 의무화 추진",
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
      "theme": "양자보안",
      "limit_up": true,
-     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
-    },
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "파인텍",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.98,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "한국정보인증",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.94,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.88,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "신성델타테크",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.97,
+     "note": "AI 데이터센터 전력 인프라 기대, 7거래일 연속 강세",
+     "theme": "초전도체",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "초전도체"
+   ]
+  },
+  {
+   "name": "파워로직스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.93,
+     "note": "AI 데이터센터 전력 인프라 기대, 7거래일 연속 강세",
+     "theme": "초전도체",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "초전도체"
+   ]
+  },
+  {
+   "name": "부산산업",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.76,
+     "note": "부산시 2027년 국비 11조383억·가덕도신공항 4,411억 확보",
+     "theme": "부산·가덕도신공항",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "부산·가덕도신공항"
+   ]
+  },
+  {
+   "name": "서울전자통신",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.76,
+     "note": "제3자배정 유증·경영권 변경 추진, 임시주총 소집 정정공시",
+     "theme": "경영권 변경",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "경영권 변경"
+   ]
+  },
+  {
+   "name": "비츠로시스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 29.93,
+     "note": "CCTV·DVR 테마 강세, 외국인 매수 유입",
+     "theme": "CCTV·자동제어",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "CCTV·자동제어"
+   ]
+  },
+  {
+   "name": "엑스게이트",
+   "appearances": [
     {
      "date": "2026-12-04",
      "pct": 22.63,
@@ -3158,10 +3294,228 @@
      "theme": "양자보안",
      "limit_up": false,
      "source": "https://www.etoday.co.kr/news/view/2657133"
+    },
+    {
+     "date": "2026-11-30",
+     "pct": 29.99,
+     "note": "EU 양자내성암호 의무화 추진",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
     }
    ],
    "themes": [
     "양자보안"
+   ]
+  },
+  {
+   "name": "한컴위드",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 22.03,
+     "note": "한컴 계열 전자서명·보안",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "파수AI",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 18.43,
+     "note": "문서·데이터 보안",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "아이티센피엔에스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 15.96,
+     "note": "아이티센 계열 IT·보안",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "코위버",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 15.51,
+     "note": "장중 상한가 8,800원 터치 후 반납",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    },
+    {
+     "date": "2026-11-30",
+     "pct": 25.33,
+     "note": "",
+     "theme": "광통신",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "광통신",
+    "양자보안"
+   ]
+  },
+  {
+   "name": "지니언스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 9.79,
+     "note": "관심주 · 장중 62,400원",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "한국전자인증",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 9.14,
+     "note": "공동인증서·PKI",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "그린리소스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 17.92,
+     "note": "초전도체+반도체 소재 겹재료",
+     "theme": "초전도체",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "초전도체"
+   ]
+  },
+  {
+   "name": "서남",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": 7.27,
+     "note": "장중 2,860원(+30%) 터치 후 반납",
+     "theme": "초전도체",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "초전도체"
+   ]
+  },
+  {
+   "name": "레인보우로보틱스",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": -14.09,
+     "note": "로봇 대장주 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    },
+    {
+     "date": "2026-11-30",
+     "pct": 7.91,
+     "note": "",
+     "theme": "로봇",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "로봇",
+    "하락"
+   ]
+  },
+  {
+   "name": "로보티즈",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": -11.94,
+     "note": "로봇 동반 급락",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "삼성전기",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": -8.96,
+     "note": "반도체·부품 대형주 급락",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "두산에너빌리티",
+   "appearances": [
+    {
+     "date": "2026-12-04",
+     "pct": -9.51,
+     "note": "기계·장비 업종 -7.96%",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "하락"
    ]
   },
   {
@@ -3261,31 +3615,6 @@
    ]
   },
   {
-   "name": "코위버",
-   "appearances": [
-    {
-     "date": "2026-11-30",
-     "pct": 25.33,
-     "note": "",
-     "theme": "광통신",
-     "limit_up": false,
-     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
-    },
-    {
-     "date": "2026-12-04",
-     "pct": 15.51,
-     "note": "장중 상한가 8,800원 터치 후 반납",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "광통신",
-    "양자보안"
-   ]
-  },
-  {
    "name": "우리로",
    "appearances": [
     {
@@ -3379,31 +3708,6 @@
    ],
    "themes": [
     "로봇"
-   ]
-  },
-  {
-   "name": "레인보우로보틱스",
-   "appearances": [
-    {
-     "date": "2026-11-30",
-     "pct": 7.91,
-     "note": "",
-     "theme": "로봇",
-     "limit_up": false,
-     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
-    },
-    {
-     "date": "2026-12-04",
-     "pct": -14.09,
-     "note": "로봇 대장주 차익실현",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "로봇",
-    "하락"
    ]
   },
   {
@@ -3725,310 +4029,6 @@
    "themes": [
     "하락"
    ]
-  },
-  {
-   "name": "라닉스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.99,
-     "note": "PQC 보안칩 기반 양자보안 체계 구축 발표",
-     "theme": "양자보안(PQC)",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안(PQC)"
-   ]
-  },
-  {
-   "name": "파인텍",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.98,
-     "note": "PQC 테마 동반(조리로봇 매장 개점 재료 겸)",
-     "theme": "양자보안(PQC)",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안(PQC)"
-   ]
-  },
-  {
-   "name": "한국정보인증",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.94,
-     "note": "공동인증서 PQC 적용 솔루션 상용화",
-     "theme": "양자보안(PQC)",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안(PQC)"
-   ]
-  },
-  {
-   "name": "퀀텀레일",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.88,
-     "note": "2거래일 연속 상한가, 테마 편승(직접 재료 미확인)",
-     "theme": "양자보안(PQC)",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안(PQC)"
-   ]
-  },
-  {
-   "name": "신성델타테크",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.97,
-     "note": "초전도체 대표 테마주",
-     "theme": "초전도체",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "초전도체"
-   ]
-  },
-  {
-   "name": "파워로직스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.93,
-     "note": "초전도체 테마 동반",
-     "theme": "초전도체",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "초전도체"
-   ]
-  },
-  {
-   "name": "부산산업",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.76,
-     "note": "레미콘·건자재, 코스피 유일 상한가",
-     "theme": "부산·가덕도신공항",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "부산·가덕도신공항"
-   ]
-  },
-  {
-   "name": "서울전자통신",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.76,
-     "note": "경영권 재편 기대",
-     "theme": "경영권 변경",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "경영권 변경"
-   ]
-  },
-  {
-   "name": "비츠로시스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.93,
-     "note": "전력·교통 인프라 자동제어",
-     "theme": "CCTV·자동제어",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "CCTV·자동제어"
-   ]
-  },
-  {
-   "name": "한컴위드",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 22.03,
-     "note": "한컴 계열 전자서명·보안",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "파수AI",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 18.43,
-     "note": "문서·데이터 보안",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "아이티센피엔에스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 15.96,
-     "note": "아이티센 계열 IT·보안",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "지니언스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 9.79,
-     "note": "관심주 · 장중 62,400원",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "한국전자인증",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 9.14,
-     "note": "공동인증서·PKI",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "그린리소스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 17.92,
-     "note": "초전도체+반도체 소재 겹재료",
-     "theme": "초전도체·소재",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "초전도체·소재"
-   ]
-  },
-  {
-   "name": "서남",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 7.27,
-     "note": "장중 2,860원(+30%) 터치 후 반납",
-     "theme": "초전도체·소재",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "초전도체·소재"
-   ]
-  },
-  {
-   "name": "로보티즈",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": -11.94,
-     "note": "로봇 동반 급락",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "하락"
-   ]
-  },
-  {
-   "name": "삼성전기",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": -8.96,
-     "note": "반도체·부품 대형주 급락",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "하락"
-   ]
-  },
-  {
-   "name": "두산에너빌리티",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": -9.51,
-     "note": "기계·장비 업종 -7.96%",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "하락"
-   ]
   }
  ],
  "themes": [
@@ -4038,6 +4038,10 @@
   },
   {
    "name": "보안",
+   "count": 19
+  },
+  {
+   "name": "양자보안",
    "count": 19
   },
   {
@@ -4057,7 +4061,11 @@
    "count": 7
   },
   {
-   "name": "양자보안",
+   "name": "초전도체",
+   "count": 7
+  },
+  {
+   "name": "하락",
    "count": 7
   },
   {
@@ -4073,32 +4081,20 @@
    "count": 5
   },
   {
-   "name": "수급·경영권",
+   "name": "부산·가덕도신공항",
    "count": 4
   },
   {
-   "name": "하락",
-   "count": 3
-  },
-  {
-   "name": "양자보안(PQC)",
-   "count": 3
-  },
-  {
-   "name": "초전도체",
-   "count": 3
-  },
-  {
-   "name": "부산·가덕도신공항",
-   "count": 3
-  },
-  {
    "name": "경영권 변경",
-   "count": 3
+   "count": 4
   },
   {
    "name": "CCTV·자동제어",
-   "count": 3
+   "count": 4
+  },
+  {
+   "name": "수급·경영권",
+   "count": 4
   },
   {
    "name": "데이터센터",
@@ -4122,10 +4118,6 @@
   },
   {
    "name": "금융",
-   "count": 1
-  },
-  {
-   "name": "초전도체·소재",
    "count": 1
   }
  ]
