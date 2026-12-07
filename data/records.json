@@ -12,6 +12,233 @@
  },
  "days": [
   {
+   "date": "2026-12-07",
+   "label": "12월 7일 상한가·특징주",
+   "market": {
+    "kospi": {
+     "value": 5223.94,
+     "pct": -0.34
+    },
+    "kosdaq": {
+     "value": 707.27,
+     "pct": -0.58
+    }
+   },
+   "summary": "정규장 마감 · 코스피 -0.34%·코스닥 -0.58% 약보합, 연쇄 해킹·NSA PQC 권고에 코스닥 보안주 10종목 상한가",
+   "source": "https://www.etoday.co.kr/news/view/2657860",
+   "themes": [
+    {
+     "theme": "보안",
+     "catalyst": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "stocks": [
+      {
+       "name": "파이오링크",
+       "pct": 30.0,
+       "limit_up": true,
+       "note": "네트워크 보안장비·스위치, 해킹 확산에 보안 투자 확대 기대"
+      },
+      {
+       "name": "지니언스",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "NAC(네트워크 접근제어) 대표 수혜주, 거래대금 3,881억"
+      },
+      {
+       "name": "이글루",
+       "pct": 29.93,
+       "limit_up": true,
+       "note": "보안관제·SIEM, 개별 재료 없이 테마 동반"
+      },
+      {
+       "name": "휴네시온",
+       "pct": 29.88,
+       "limit_up": true,
+       "note": "망연계·보안솔루션 테마 동반"
+      },
+      {
+       "name": "인스피언",
+       "pct": 29.88,
+       "limit_up": true,
+       "note": "DB접근제어·데이터 암호화"
+      },
+      {
+       "name": "아우토크립트",
+       "pct": 29.85,
+       "limit_up": true,
+       "note": "자동차 사이버보안 + CES 2027 참가·피지컬 AI 보안 발표"
+      }
+     ]
+    },
+    {
+     "theme": "양자보안",
+     "catalyst": "AI발 암호체계 위협 — 오픈AI·앤트로픽이 미공개 모델에서 기존 암호 약점 발견, PQC 전환 2027년 상반기로 앞당김",
+     "stocks": [
+      {
+       "name": "한국정보인증",
+       "pct": 29.93,
+       "limit_up": true,
+       "note": "공인인증서·전자서명, 2거래일 연속 상한가(12/4~)"
+      },
+      {
+       "name": "아톤",
+       "pct": 29.89,
+       "limit_up": true,
+       "note": "간편인증·핀테크 보안"
+      }
+     ]
+    },
+    {
+     "theme": "데이터센터",
+     "catalyst": "삼성역 인근 5MW 규모 제2 데이터센터 공동사업 참여 검토 공시",
+     "stocks": [
+      {
+       "name": "타임X AI",
+       "pct": 29.89,
+       "limit_up": true,
+       "note": "최대주주 휴먼데이터와 데이터센터 공동사업 검토"
+      }
+     ]
+    },
+    {
+     "theme": "엔터·미디어",
+     "catalyst": "액면병합 주권 변경상장으로 거래재개 + 중국 QC미디어와 영화 애니메이션 리메이크 추진",
+     "stocks": [
+      {
+       "name": "덱스터",
+       "pct": 29.84,
+       "limit_up": true,
+       "note": "'신과함께-죄와 벌'·'인과 연' 중국 리메이크"
+      }
+     ]
+    }
+   ],
+   "featured": [
+    {
+     "theme": "보안",
+     "stocks": [
+      {
+       "name": "윈스테크넷",
+       "pct": 27.97,
+       "note": "침입방지(IPS)·네트워크 보안"
+      },
+      {
+       "name": "한국전자인증",
+       "pct": 27.97,
+       "note": "공동인증서·PKI"
+      },
+      {
+       "name": "한컴위드",
+       "pct": 24.24,
+       "note": "한컴 계열 암호·전자문서 보안"
+      },
+      {
+       "name": "에스피소프트",
+       "pct": 23.67,
+       "note": "SI·보안 구축"
+      },
+      {
+       "name": "싸이버원",
+       "pct": 21.97,
+       "note": "보안관제·컨설팅"
+      },
+      {
+       "name": "시큐브",
+       "pct": 19.66,
+       "note": "통합보안·인증"
+      },
+      {
+       "name": "라온시큐어",
+       "pct": 19.38,
+       "note": "인증·블록체인 보안"
+      },
+      {
+       "name": "케이씨에스",
+       "pct": 19.1,
+       "note": "PKI·보안솔루션"
+      }
+     ]
+    },
+    {
+     "theme": "양자보안",
+     "stocks": [
+      {
+       "name": "아이씨티케이",
+       "pct": 17.21,
+       "note": "양자난수칩·PQC"
+      },
+      {
+       "name": "케이사인",
+       "pct": 16.95,
+       "note": "DB암호화·개인정보보호"
+      },
+      {
+       "name": "알서포트",
+       "pct": 16.89,
+       "note": "원격지원·제로트러스트"
+      },
+      {
+       "name": "오픈베이스",
+       "pct": 15.88,
+       "note": "네트워크·보안 유통"
+      },
+      {
+       "name": "안랩",
+       "pct": 15.81,
+       "note": "보안 대장주, 거래대금 2,643억"
+      },
+      {
+       "name": "모니터랩",
+       "pct": 14.17,
+       "note": "클라우드·웹방화벽"
+      }
+     ]
+    },
+    {
+     "theme": "SI·시스템통합",
+     "stocks": [
+      {
+       "name": "롯데이노베이트",
+       "pct": 10.97,
+       "note": "SI·클라우드, 보안 투자 확대 수혜 기대"
+      },
+      {
+       "name": "삼성SDS",
+       "pct": 10.08,
+       "note": "PQC 사업·SI 대형주, 장중 +16.4%"
+      },
+      {
+       "name": "에스원",
+       "pct": 3.58,
+       "note": "코스피 물리보안 동반 강세"
+      }
+     ]
+    }
+   ],
+   "decliners": [
+    {
+     "name": "주성엔지니어링",
+     "pct": -5.89,
+     "note": "반도체 장비주 차익실현"
+    },
+    {
+     "name": "심텍",
+     "pct": -5.87,
+     "note": "반도체 기판주 급락"
+    },
+    {
+     "name": "SK스퀘어",
+     "pct": -3.28,
+     "note": "반도체 중간지주 동반 약세"
+    },
+    {
+     "name": "LG에너지솔루션",
+     "pct": -2.74,
+     "note": "사이버 공격으로 국내외 생산시설 가동 중단"
+    }
+   ],
+   "insight": "코스피는 5,341.38(+1.90%)로 상승 출발했으나 반도체 대형주 약세와 외국인 매도로 상승분을 반납, 장중 5,128.12까지 밀렸다. 수급은 외국인 -5,891억·기관 -3,037억·개인 -16억, 기타법인 +8,917억이 하단을 지지. 코스피·코스닥·삼성전자 모두 5일선 이탈(코스피 -1.87%·코스닥 -2.81%·삼성전자 -3.48%) — 지수는 약세인데 보안 테마에만 수급이 몰린 하루."
+  },
+  {
    "date": "2026-12-04",
    "label": "12월 4일 상한가·특징주",
    "market": {
@@ -3141,6 +3368,572 @@
  ],
  "stocks": [
   {
+   "name": "파이오링크",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 30.0,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "지니언스",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.96,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 9.79,
+     "note": "관심주 · 장중 62,400원",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "보안",
+    "양자보안"
+   ]
+  },
+  {
+   "name": "이글루",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.93,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "휴네시온",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.88,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "인스피언",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.88,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "아우토크립트",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.85,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "한국정보인증",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.93,
+     "note": "AI발 암호체계 위협 — 오픈AI·앤트로픽이 미공개 모델에서 기존 암호 약점 발견, PQC 전환 2027년 상반기로 앞당김",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 29.94,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "아톤",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.89,
+     "note": "AI발 암호체계 위협 — 오픈AI·앤트로픽이 미공개 모델에서 기존 암호 약점 발견, PQC 전환 2027년 상반기로 앞당김",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-11-30",
+     "pct": 26.68,
+     "note": "",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "보안",
+    "양자보안"
+   ]
+  },
+  {
+   "name": "타임X AI",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.89,
+     "note": "삼성역 인근 5MW 규모 제2 데이터센터 공동사업 참여 검토 공시",
+     "theme": "데이터센터",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "데이터센터"
+   ]
+  },
+  {
+   "name": "덱스터",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 29.84,
+     "note": "액면병합 주권 변경상장으로 거래재개 + 중국 QC미디어와 영화 애니메이션 리메이크 추진",
+     "theme": "엔터·미디어",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "엔터·미디어"
+   ]
+  },
+  {
+   "name": "윈스테크넷",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 27.97,
+     "note": "침입방지(IPS)·네트워크 보안",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "한국전자인증",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 27.97,
+     "note": "공동인증서·PKI",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 9.14,
+     "note": "공동인증서·PKI",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "보안",
+    "양자보안"
+   ]
+  },
+  {
+   "name": "한컴위드",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 24.24,
+     "note": "한컴 계열 암호·전자문서 보안",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 22.03,
+     "note": "한컴 계열 전자서명·보안",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "보안",
+    "양자보안"
+   ]
+  },
+  {
+   "name": "에스피소프트",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 23.67,
+     "note": "SI·보안 구축",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "싸이버원",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 21.97,
+     "note": "보안관제·컨설팅",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "시큐브",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 19.66,
+     "note": "통합보안·인증",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "라온시큐어",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 19.38,
+     "note": "인증·블록체인 보안",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "케이씨에스",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 19.1,
+     "note": "PKI·보안솔루션",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "아이씨티케이",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 17.21,
+     "note": "양자난수칩·PQC",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-11-30",
+     "pct": 29.97,
+     "note": "EU 양자내성암호 의무화 추진",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "케이사인",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 16.95,
+     "note": "DB암호화·개인정보보호",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "알서포트",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 16.89,
+     "note": "원격지원·제로트러스트",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "오픈베이스",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 15.88,
+     "note": "네트워크·보안 유통",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "안랩",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 15.81,
+     "note": "보안 대장주, 거래대금 2,643억",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "모니터랩",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 14.17,
+     "note": "클라우드·웹방화벽",
+     "theme": "양자보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "양자보안"
+   ]
+  },
+  {
+   "name": "롯데이노베이트",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 10.97,
+     "note": "SI·클라우드, 보안 투자 확대 수혜 기대",
+     "theme": "SI·시스템통합",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "SI·시스템통합"
+   ]
+  },
+  {
+   "name": "삼성SDS",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 10.08,
+     "note": "PQC 사업·SI 대형주, 장중 +16.4%",
+     "theme": "SI·시스템통합",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "SI·시스템통합"
+   ]
+  },
+  {
+   "name": "에스원",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": 3.58,
+     "note": "코스피 물리보안 동반 강세",
+     "theme": "SI·시스템통합",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "SI·시스템통합"
+   ]
+  },
+  {
+   "name": "주성엔지니어링",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": -5.89,
+     "note": "반도체 장비주 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-11-09",
+     "pct": 6.7,
+     "note": "장비주 반등",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체",
+    "하락"
+   ]
+  },
+  {
+   "name": "심텍",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": -5.87,
+     "note": "반도체 기판주 급락",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    },
+    {
+     "date": "2026-11-09",
+     "pct": 6.84,
+     "note": "저가 매수·기판주 반등",
+     "theme": "반도체",
+     "limit_up": false,
+     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
+    }
+   ],
+   "themes": [
+    "반도체",
+    "하락"
+   ]
+  },
+  {
+   "name": "SK스퀘어",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": -3.28,
+     "note": "반도체 중간지주 동반 약세",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "LG에너지솔루션",
+   "appearances": [
+    {
+     "date": "2026-12-07",
+     "pct": -2.74,
+     "note": "사이버 공격으로 국내외 생산시설 가동 중단",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
    "name": "라닉스",
    "appearances": [
     {
@@ -3162,22 +3955,6 @@
     {
      "date": "2026-12-04",
      "pct": 29.98,
-     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
-     "theme": "양자보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "한국정보인증",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.94,
      "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
      "theme": "양자보안",
      "limit_up": true,
@@ -3309,22 +4086,6 @@
    ]
   },
   {
-   "name": "한컴위드",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 22.03,
-     "note": "한컴 계열 전자서명·보안",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
    "name": "파수AI",
    "appearances": [
     {
@@ -3378,38 +4139,6 @@
    ],
    "themes": [
     "광통신",
-    "양자보안"
-   ]
-  },
-  {
-   "name": "지니언스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 9.79,
-     "note": "관심주 · 장중 62,400원",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "한국전자인증",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 9.14,
-     "note": "공동인증서·PKI",
-     "theme": "양자보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
     "양자보안"
    ]
   },
@@ -3519,22 +4248,6 @@
    ]
   },
   {
-   "name": "아이씨티케이",
-   "appearances": [
-    {
-     "date": "2026-11-30",
-     "pct": 29.97,
-     "note": "EU 양자내성암호 의무화 추진",
-     "theme": "양자보안",
-     "limit_up": true,
-     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
    "name": "한국첨단소재",
    "appearances": [
     {
@@ -3628,22 +4341,6 @@
    ],
    "themes": [
     "광통신"
-   ]
-  },
-  {
-   "name": "아톤",
-   "appearances": [
-    {
-     "date": "2026-11-30",
-     "pct": 26.68,
-     "note": "",
-     "theme": "보안",
-     "limit_up": false,
-     "source": "https://www.threads.com/@leooon__r/post/DgXIgIIEphr"
-    }
-   ],
-   "themes": [
-    "보안"
    ]
   },
   {
@@ -3903,38 +4600,6 @@
    ]
   },
   {
-   "name": "심텍",
-   "appearances": [
-    {
-     "date": "2026-11-09",
-     "pct": 6.84,
-     "note": "저가 매수·기판주 반등",
-     "theme": "반도체",
-     "limit_up": false,
-     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
-    }
-   ],
-   "themes": [
-    "반도체"
-   ]
-  },
-  {
-   "name": "주성엔지니어링",
-   "appearances": [
-    {
-     "date": "2026-11-09",
-     "pct": 6.7,
-     "note": "장비주 반등",
-     "theme": "반도체",
-     "limit_up": false,
-     "source": "https://www.threads.com/@leooon__r/post/DfhOm3qEodI"
-    }
-   ],
-   "themes": [
-    "반도체"
-   ]
-  },
-  {
    "name": "이오테크닉스",
    "appearances": [
     {
@@ -4038,11 +4703,11 @@
   },
   {
    "name": "보안",
-   "count": 19
+   "count": 36
   },
   {
    "name": "양자보안",
-   "count": 19
+   "count": 28
   },
   {
    "name": "로봇",
@@ -4051,6 +4716,14 @@
   {
    "name": "바이오·제약",
    "count": 17
+  },
+  {
+   "name": "하락",
+   "count": 11
+  },
+  {
+   "name": "엔터·미디어",
+   "count": 9
   },
   {
    "name": "광통신",
@@ -4065,16 +4738,12 @@
    "count": 7
   },
   {
-   "name": "하락",
-   "count": 7
+   "name": "데이터센터",
+   "count": 6
   },
   {
    "name": "항공",
    "count": 6
-  },
-  {
-   "name": "엔터·미디어",
-   "count": 5
   },
   {
    "name": "남북경협",
@@ -4097,8 +4766,8 @@
    "count": 4
   },
   {
-   "name": "데이터센터",
-   "count": 2
+   "name": "SI·시스템통합",
+   "count": 3
   },
   {
    "name": "전력·전선",
