@@ -12,6 +12,269 @@
  },
  "days": [
   {
+   "date": "2026-12-08",
+   "label": "12월 8일 상한가·특징주",
+   "market": {
+    "kospi": {
+     "value": 5328.41,
+     "pct": 2.0
+    },
+    "kosdaq": {
+     "value": 729.53,
+     "pct": 3.15
+    }
+   },
+   "summary": "정규장 마감 · 코스피 +2.00%·코스닥 +3.15% V자 반전(코스피 5,300선 회복), AI 에이전트·보안·로봇·저시총에서 상한가 10종목(코스피 1·코스닥 9)",
+   "source": "https://www.etoday.co.kr/news/view/2658385",
+   "themes": [
+    {
+     "theme": "AI 소프트웨어",
+     "catalyst": "오픈AI·엔비디아·MS·노션 등이 서로 다른 AI 에이전트의 업무 맥락·데이터를 주고받는 '인터오퍼러블 컨텍스트' 표준 공동 이니셔티브 발표 + 메타 개인용 AI 에이전트 '뮤즈' EU 전역 출시 — 예약·환불·메일까지 처리하는 에이전트 시장 기대가 국내 SW주로 확산",
+     "stocks": [
+      {
+       "name": "코난테크놀로지",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "AI 솔루션·국방 AI, 통신모듈 에이엠과 국방 AI·통신보안 MOU — 거래대금 2.5억으로 매우 얇음"
+      },
+      {
+       "name": "에스피소프트",
+       "pct": 29.95,
+       "limit_up": true,
+       "note": "AI+PQC 결합 차세대 방화벽 연내 출시 재료, 별도 신규 공시는 없음 — 거래대금 3,411억으로 이날 최대"
+      },
+      {
+       "name": "솔트룩스",
+       "pct": 29.94,
+       "limit_up": true,
+       "note": "AI·빅데이터, AI 에이전트 표준화 기대 — 보도 일부는 16,520원(+27.47%)으로 집계"
+      }
+     ]
+    },
+    {
+     "theme": "보안",
+     "catalyst": "금융권을 넘어 기업으로 확산된 연쇄 해킹 — 개인정보 유출·생산 중단(LG에너지솔루션 등)에 보안 투자 확대 기대, 2거래일째 강세",
+     "stocks": [
+      {
+       "name": "이글루",
+       "pct": 29.96,
+       "limit_up": true,
+       "note": "보안관제·SIEM, 2거래일 연속 상한가 — 거래대금 1,230억"
+      },
+      {
+       "name": "인스피언",
+       "pct": 29.95,
+       "limit_up": true,
+       "note": "DB접근제어·데이터 암호화, 2거래일 연속 상한가 + 라온시큐리티 지분 80% 우선 취득(31일 예정)"
+      }
+     ]
+    },
+    {
+     "theme": "로봇",
+     "catalyst": "삼성중공업에 휴머노이드 로봇과 자체 피지컬 AI 플랫폼 '하이퍼 파운드리(Hyper Foundry)' 공급 발표 + CES 2027 삼성전자 휴머노이드 공개 기대",
+     "stocks": [
+      {
+       "name": "빅웨이브로보틱스",
+       "pct": 29.95,
+       "limit_up": true,
+       "note": "삼성중공업 공급 소식 — 거래대금 495억, 최근 20거래일 수익률 56%"
+      }
+     ]
+    },
+    {
+     "theme": "저시총·상폐완화",
+     "catalyst": "거래소 시가총액 상장폐지 요건(이익 요건) 완화 기대 — 초저시총·관리종목으로 수급 집중",
+     "stocks": [
+      {
+       "name": "STX그린로지스",
+       "pct": 29.84,
+       "limit_up": true,
+       "note": "코스피 유일 보통주 상한가, 2,010원"
+      },
+      {
+       "name": "버넥트",
+       "pct": 29.98,
+       "limit_up": true,
+       "note": "산업용 XR, 시총 148억 초저시총 — 거래대금 7.2억으로 얇음"
+      },
+      {
+       "name": "엔젠바이오",
+       "pct": 29.99,
+       "limit_up": true,
+       "note": "관리종목, 전일 급락 반발 매수 — 신규 공시 없음"
+      }
+     ]
+    },
+    {
+     "theme": "이커머스·ETF",
+     "catalyst": "메타 AI 에이전트 뮤즈 유럽 출시 + 10일 선물·옵션 동시만기 전후 약 10조원 ETF 정기변경 편입 기대",
+     "stocks": [
+      {
+       "name": "카페24",
+       "pct": 29.77,
+       "limit_up": true,
+       "note": "IT플랫폼·유튜브 쇼핑 연동, ETF 편입은 기대 단계 — 거래대금 580억"
+      }
+     ]
+    }
+   ],
+   "featured": [
+    {
+     "theme": "이차전지",
+     "stocks": [
+      {
+       "name": "레이크머티리얼즈",
+       "pct": 21.55,
+       "note": "전고체 전해질 원료 황화리튬 양산 기술(자회사 레이크테크놀로지)"
+      },
+      {
+       "name": "이수스페셜티케미컬",
+       "pct": 20.36,
+       "note": "황화리튬 상업 생산 — 삼성전자 휴머노이드·전고체 기대"
+      },
+      {
+       "name": "에코프로비엠",
+       "pct": 11.37,
+       "note": "낙폭과대 반발 매수, 2차전지 업종 상승률 1위 견인"
+      },
+      {
+       "name": "LG화학",
+       "pct": 9.33,
+       "note": "전고체·양극재 대형주 동반 강세"
+      },
+      {
+       "name": "에코프로",
+       "pct": 8.08,
+       "note": "코스닥 금융 업종(+5.89%) 상승 주도"
+      },
+      {
+       "name": "LG에너지솔루션",
+       "pct": 7.45,
+       "note": "해킹으로 생산 중단 이틀째에도 반발 매수 유입"
+      }
+     ]
+    },
+    {
+     "theme": "지주사·저PBR",
+     "stocks": [
+      {
+       "name": "HD현대",
+       "pct": 10.46,
+       "note": "상속·증여세법 개정안 국회 통과로 지주사 재평가"
+      },
+      {
+       "name": "오리온홀딩스",
+       "pct": 10.37,
+       "note": "지주사 순환매"
+      },
+      {
+       "name": "롯데지주",
+       "pct": 8.1,
+       "note": "지주사 순환매"
+      },
+      {
+       "name": "현대제철",
+       "pct": 14.39,
+       "note": "저PBR 재평가·철강 업종(+3.28%) 주도"
+      }
+     ]
+    },
+    {
+     "theme": "보안",
+     "stocks": [
+      {
+       "name": "휴네시온",
+       "pct": 23.76,
+       "note": "망연계·보안솔루션 — 거래대금 217억"
+      },
+      {
+       "name": "파이오링크",
+       "pct": 17.13,
+       "note": "네트워크 보안장비, 전일 상한가 이후 추가 상승"
+      }
+     ]
+    },
+    {
+     "theme": "로봇",
+     "stocks": [
+      {
+       "name": "에이엘로봇",
+       "pct": 22.65,
+       "note": "일본 SE사에 관절형 토크센서 양산 공급 — 거래대금 2,979억"
+      },
+      {
+       "name": "로보티즈",
+       "pct": 4.87,
+       "note": "로봇 대장주 동반 상승"
+      }
+     ]
+    },
+    {
+     "theme": "AI 소프트웨어",
+     "stocks": [
+      {
+       "name": "와이즈넛",
+       "pct": 16.41,
+       "note": "AI 챗봇·검색엔진"
+      },
+      {
+       "name": "셀바스AI",
+       "pct": 15.09,
+       "note": "의료·음성 AI"
+      }
+     ]
+    },
+    {
+     "theme": "자동차·부품",
+     "stocks": [
+      {
+       "name": "디아이씨",
+       "pct": 26.85,
+       "note": "중국산 희토류 안 쓰는 전기차·로봇용 모터를 인천대와 공동 개발"
+      }
+     ]
+    }
+   ],
+   "decliners": [
+    {
+     "name": "코오롱티슈진",
+     "pct": -29.94,
+     "note": "TG-C 미국 3상 1차 유효성 평가변수 미충족 — 2거래일 연속 하한가"
+    },
+    {
+     "name": "에이전트AI",
+     "pct": -19.49,
+     "note": "전일 급등 후 차익실현"
+    },
+    {
+     "name": "퀀텀레일",
+     "pct": -14.35,
+     "note": "양자보안 테마 차익실현"
+    },
+    {
+     "name": "라닉스",
+     "pct": -13.97,
+     "note": "양자보안 테마 차익실현"
+    },
+    {
+     "name": "펩트론",
+     "pct": -12.13,
+     "note": "바이오 차익실현"
+    },
+    {
+     "name": "타임X AI",
+     "pct": -11.92,
+     "note": "전일 상한가 다음날 되돌림"
+    },
+    {
+     "name": "지니언스",
+     "pct": -4.53,
+     "note": "전일 상한가 이후 차익실현 — 거래대금 3,174억"
+    }
+   ],
+   "insight": "코스피는 간밤 나스닥 -1.49%·필라델피아 반도체 -3.96%에 5,113.64(-2.11%)로 출발해 장중 5,105.98까지 밀린 뒤 11시경 상승 전환, 고점(5,328.41)으로 마감했다. 반도체 대신 지주사·이차전지·AI 소프트웨어로 순환매가 붙은 장. 수급은 기관 +3,083억·기타법인 +9,142억(SK하이닉스 자사주 매입)이 지수를 끌어올린 반면 외국인 -1조65억·개인 -2,175억. 코스피·코스닥 모두 5일선을 두고 엇갈렸다 — 코스피 5,328.41은 5일선 5,332.21을 -0.07% 밑돌아 아슬아슬한 이탈(3거래일째), 코스닥 729.53은 5일선 727.30을 +0.31% 웃돌며 회복. 삼성전자 187,000원(+0.81%)은 5일선 191,560원 대비 -2.38%로 이탈 지속. 지수는 2~3% 올랐지만 상한가 10곳은 AI·로봇·저시총 수급에서 나왔고, 전일 상한가 보안주(지니언스 -4.53%, 드림시큐리티 -10.80%)는 차익실현 — 재료의 지속성(공시·수주 확인) 없이는 되돌림이 빠른 장."
+  },
+  {
    "date": "2026-12-07",
    "label": "12월 7일 상한가·특징주",
    "market": {
@@ -3368,8 +3631,394 @@
  ],
  "stocks": [
   {
+   "name": "코난테크놀로지",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.96,
+     "note": "오픈AI·엔비디아·MS·노션 등이 서로 다른 AI 에이전트의 업무 맥락·데이터를 주고받는 '인터오퍼러블 컨텍스트' 표준 공동 이니셔티브 발표 + 메타 개인용 AI 에이전트 '뮤즈' EU 전역 출시 — 예약·환불·메일까지 처리하는 에이전트 시장 기대가 국내 SW주로 확산",
+     "theme": "AI 소프트웨어",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "AI 소프트웨어"
+   ]
+  },
+  {
+   "name": "에스피소프트",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.95,
+     "note": "오픈AI·엔비디아·MS·노션 등이 서로 다른 AI 에이전트의 업무 맥락·데이터를 주고받는 '인터오퍼러블 컨텍스트' 표준 공동 이니셔티브 발표 + 메타 개인용 AI 에이전트 '뮤즈' EU 전역 출시 — 예약·환불·메일까지 처리하는 에이전트 시장 기대가 국내 SW주로 확산",
+     "theme": "AI 소프트웨어",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": 23.67,
+     "note": "SI·보안 구축",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "AI 소프트웨어",
+    "보안"
+   ]
+  },
+  {
+   "name": "솔트룩스",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.94,
+     "note": "오픈AI·엔비디아·MS·노션 등이 서로 다른 AI 에이전트의 업무 맥락·데이터를 주고받는 '인터오퍼러블 컨텍스트' 표준 공동 이니셔티브 발표 + 메타 개인용 AI 에이전트 '뮤즈' EU 전역 출시 — 예약·환불·메일까지 처리하는 에이전트 시장 기대가 국내 SW주로 확산",
+     "theme": "AI 소프트웨어",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "AI 소프트웨어"
+   ]
+  },
+  {
+   "name": "이글루",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.96,
+     "note": "금융권을 넘어 기업으로 확산된 연쇄 해킹 — 개인정보 유출·생산 중단(LG에너지솔루션 등)에 보안 투자 확대 기대, 2거래일째 강세",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": 29.93,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "인스피언",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.95,
+     "note": "금융권을 넘어 기업으로 확산된 연쇄 해킹 — 개인정보 유출·생산 중단(LG에너지솔루션 등)에 보안 투자 확대 기대, 2거래일째 강세",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": 29.88,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
+   "name": "빅웨이브로보틱스",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.95,
+     "note": "삼성중공업에 휴머노이드 로봇과 자체 피지컬 AI 플랫폼 '하이퍼 파운드리(Hyper Foundry)' 공급 발표 + CES 2027 삼성전자 휴머노이드 공개 기대",
+     "theme": "로봇",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "STX그린로지스",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.84,
+     "note": "거래소 시가총액 상장폐지 요건(이익 요건) 완화 기대 — 초저시총·관리종목으로 수급 집중",
+     "theme": "저시총·상폐완화",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "저시총·상폐완화"
+   ]
+  },
+  {
+   "name": "버넥트",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.98,
+     "note": "거래소 시가총액 상장폐지 요건(이익 요건) 완화 기대 — 초저시총·관리종목으로 수급 집중",
+     "theme": "저시총·상폐완화",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "저시총·상폐완화"
+   ]
+  },
+  {
+   "name": "엔젠바이오",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.99,
+     "note": "거래소 시가총액 상장폐지 요건(이익 요건) 완화 기대 — 초저시총·관리종목으로 수급 집중",
+     "theme": "저시총·상폐완화",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "저시총·상폐완화"
+   ]
+  },
+  {
+   "name": "카페24",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 29.77,
+     "note": "메타 AI 에이전트 뮤즈 유럽 출시 + 10일 선물·옵션 동시만기 전후 약 10조원 ETF 정기변경 편입 기대",
+     "theme": "이커머스·ETF",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이커머스·ETF"
+   ]
+  },
+  {
+   "name": "레이크머티리얼즈",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 21.55,
+     "note": "전고체 전해질 원료 황화리튬 양산 기술(자회사 레이크테크놀로지)",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이차전지"
+   ]
+  },
+  {
+   "name": "이수스페셜티케미컬",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 20.36,
+     "note": "황화리튬 상업 생산 — 삼성전자 휴머노이드·전고체 기대",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이차전지"
+   ]
+  },
+  {
+   "name": "에코프로비엠",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 11.37,
+     "note": "낙폭과대 반발 매수, 2차전지 업종 상승률 1위 견인",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이차전지"
+   ]
+  },
+  {
+   "name": "LG화학",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 9.33,
+     "note": "전고체·양극재 대형주 동반 강세",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이차전지"
+   ]
+  },
+  {
+   "name": "에코프로",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 8.08,
+     "note": "코스닥 금융 업종(+5.89%) 상승 주도",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "이차전지"
+   ]
+  },
+  {
+   "name": "LG에너지솔루션",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 7.45,
+     "note": "해킹으로 생산 중단 이틀째에도 반발 매수 유입",
+     "theme": "이차전지",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": -2.74,
+     "note": "사이버 공격으로 국내외 생산시설 가동 중단",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "이차전지",
+    "하락"
+   ]
+  },
+  {
+   "name": "HD현대",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 10.46,
+     "note": "상속·증여세법 개정안 국회 통과로 지주사 재평가",
+     "theme": "지주사·저PBR",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "지주사·저PBR"
+   ]
+  },
+  {
+   "name": "오리온홀딩스",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 10.37,
+     "note": "지주사 순환매",
+     "theme": "지주사·저PBR",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "지주사·저PBR"
+   ]
+  },
+  {
+   "name": "롯데지주",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 8.1,
+     "note": "지주사 순환매",
+     "theme": "지주사·저PBR",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "지주사·저PBR"
+   ]
+  },
+  {
+   "name": "현대제철",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 14.39,
+     "note": "저PBR 재평가·철강 업종(+3.28%) 주도",
+     "theme": "지주사·저PBR",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "지주사·저PBR"
+   ]
+  },
+  {
+   "name": "휴네시온",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 23.76,
+     "note": "망연계·보안솔루션 — 거래대금 217억",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": 29.88,
+     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
+     "theme": "보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "보안"
+   ]
+  },
+  {
    "name": "파이오링크",
    "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 17.13,
+     "note": "네트워크 보안장비, 전일 상한가 이후 추가 상승",
+     "theme": "보안",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
     {
      "date": "2026-12-07",
      "pct": 30.0,
@@ -3384,8 +4033,228 @@
    ]
   },
   {
+   "name": "에이엘로봇",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 22.65,
+     "note": "일본 SE사에 관절형 토크센서 양산 공급 — 거래대금 2,979억",
+     "theme": "로봇",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "로봇"
+   ]
+  },
+  {
+   "name": "로보티즈",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 4.87,
+     "note": "로봇 대장주 동반 상승",
+     "theme": "로봇",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": -11.94,
+     "note": "로봇 동반 급락",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "로봇",
+    "하락"
+   ]
+  },
+  {
+   "name": "와이즈넛",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 16.41,
+     "note": "AI 챗봇·검색엔진",
+     "theme": "AI 소프트웨어",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "AI 소프트웨어"
+   ]
+  },
+  {
+   "name": "셀바스AI",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 15.09,
+     "note": "의료·음성 AI",
+     "theme": "AI 소프트웨어",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "AI 소프트웨어"
+   ]
+  },
+  {
+   "name": "디아이씨",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": 26.85,
+     "note": "중국산 희토류 안 쓰는 전기차·로봇용 모터를 인천대와 공동 개발",
+     "theme": "자동차·부품",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "자동차·부품"
+   ]
+  },
+  {
+   "name": "코오롱티슈진",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -29.94,
+     "note": "TG-C 미국 3상 1차 유효성 평가변수 미충족 — 2거래일 연속 하한가",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "에이전트AI",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -19.49,
+     "note": "전일 급등 후 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -14.35,
+     "note": "양자보안 테마 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 29.88,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안",
+    "하락"
+   ]
+  },
+  {
+   "name": "라닉스",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -13.97,
+     "note": "양자보안 테마 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-04",
+     "pct": 29.99,
+     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
+     "theme": "양자보안",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657133"
+    }
+   ],
+   "themes": [
+    "양자보안",
+    "하락"
+   ]
+  },
+  {
+   "name": "펩트론",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -12.13,
+     "note": "바이오 차익실현",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    }
+   ],
+   "themes": [
+    "하락"
+   ]
+  },
+  {
+   "name": "타임X AI",
+   "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -11.92,
+     "note": "전일 상한가 다음날 되돌림",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
+    {
+     "date": "2026-12-07",
+     "pct": 29.89,
+     "note": "삼성역 인근 5MW 규모 제2 데이터센터 공동사업 참여 검토 공시",
+     "theme": "데이터센터",
+     "limit_up": true,
+     "source": "https://www.etoday.co.kr/news/view/2657860"
+    }
+   ],
+   "themes": [
+    "데이터센터",
+    "하락"
+   ]
+  },
+  {
    "name": "지니언스",
    "appearances": [
+    {
+     "date": "2026-12-08",
+     "pct": -4.53,
+     "note": "전일 상한가 이후 차익실현 — 거래대금 3,174억",
+     "theme": "하락",
+     "limit_up": false,
+     "source": "https://www.etoday.co.kr/news/view/2658385"
+    },
     {
      "date": "2026-12-07",
      "pct": 29.96,
@@ -3405,55 +4274,8 @@
    ],
    "themes": [
     "보안",
-    "양자보안"
-   ]
-  },
-  {
-   "name": "이글루",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": 29.93,
-     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
-     "theme": "보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "보안"
-   ]
-  },
-  {
-   "name": "휴네시온",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": 29.88,
-     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
-     "theme": "보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "보안"
-   ]
-  },
-  {
-   "name": "인스피언",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": 29.88,
-     "note": "LG에너지솔루션 오창 공장 등 연쇄 해킹·생산중단 + 미 NSA·CISA·ONCD PQC 전환 즉시 가속 권고",
-     "theme": "보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "보안"
+    "양자보안",
+    "하락"
    ]
   },
   {
@@ -3519,22 +4341,6 @@
    "themes": [
     "보안",
     "양자보안"
-   ]
-  },
-  {
-   "name": "타임X AI",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": 29.89,
-     "note": "삼성역 인근 5MW 규모 제2 데이터센터 공동사업 참여 검토 공시",
-     "theme": "데이터센터",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "데이터센터"
    ]
   },
   {
@@ -3617,22 +4423,6 @@
    "themes": [
     "보안",
     "양자보안"
-   ]
-  },
-  {
-   "name": "에스피소프트",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": 23.67,
-     "note": "SI·보안 구축",
-     "theme": "보안",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "보안"
    ]
   },
   {
@@ -3918,59 +4708,11 @@
    ]
   },
   {
-   "name": "LG에너지솔루션",
-   "appearances": [
-    {
-     "date": "2026-12-07",
-     "pct": -2.74,
-     "note": "사이버 공격으로 국내외 생산시설 가동 중단",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657860"
-    }
-   ],
-   "themes": [
-    "하락"
-   ]
-  },
-  {
-   "name": "라닉스",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.99,
-     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
-     "theme": "양자보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
    "name": "파인텍",
    "appearances": [
     {
      "date": "2026-12-04",
      "pct": 29.98,
-     "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
-     "theme": "양자보안",
-     "limit_up": true,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
-    "양자보안"
-   ]
-  },
-  {
-   "name": "퀀텀레일",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": 29.88,
      "note": "미 NSA·빅테크 8곳 PQC 전환 촉구 + AI발 암호 무력화 우려",
      "theme": "양자보안",
      "limit_up": true,
@@ -4196,22 +4938,6 @@
    ],
    "themes": [
     "로봇",
-    "하락"
-   ]
-  },
-  {
-   "name": "로보티즈",
-   "appearances": [
-    {
-     "date": "2026-12-04",
-     "pct": -11.94,
-     "note": "로봇 동반 급락",
-     "theme": "하락",
-     "limit_up": false,
-     "source": "https://www.etoday.co.kr/news/view/2657133"
-    }
-   ],
-   "themes": [
     "하락"
    ]
   },
@@ -4698,12 +5424,12 @@
  ],
  "themes": [
   {
-   "name": "반도체",
-   "count": 37
+   "name": "보안",
+   "count": 39
   },
   {
-   "name": "보안",
-   "count": 36
+   "name": "반도체",
+   "count": 37
   },
   {
    "name": "양자보안",
@@ -4711,6 +5437,10 @@
   },
   {
    "name": "로봇",
+   "count": 24
+  },
+  {
+   "name": "하락",
    "count": 18
   },
   {
@@ -4718,8 +5448,8 @@
    "count": 17
   },
   {
-   "name": "하락",
-   "count": 11
+   "name": "이차전지",
+   "count": 13
   },
   {
    "name": "엔터·미디어",
@@ -4730,8 +5460,8 @@
    "count": 9
   },
   {
-   "name": "이차전지",
-   "count": 7
+   "name": "AI 소프트웨어",
+   "count": 8
   },
   {
    "name": "초전도체",
@@ -4746,8 +5476,16 @@
    "count": 6
   },
   {
+   "name": "저시총·상폐완화",
+   "count": 6
+  },
+  {
    "name": "남북경협",
    "count": 5
+  },
+  {
+   "name": "이커머스·ETF",
+   "count": 4
   },
   {
    "name": "부산·가덕도신공항",
@@ -4759,6 +5497,10 @@
   },
   {
    "name": "CCTV·자동제어",
+   "count": 4
+  },
+  {
+   "name": "지주사·저PBR",
    "count": 4
   },
   {
@@ -4787,6 +5529,10 @@
   },
   {
    "name": "금융",
+   "count": 1
+  },
+  {
+   "name": "자동차·부품",
    "count": 1
   }
  ]
